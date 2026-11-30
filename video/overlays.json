@@ -95,60 +95,806 @@
        "line": "що я отримую разом з відповідальністю"
       }
      ]
+    },
+    {
+     "anchor": "в кризу (26.3)",
+     "from": 789,
+     "to": 888,
+     "lines": [
+      "у кризу — охочіше"
+     ],
+     "note": "( ніж у спокійний час )",
+     "notePos": "under"
+    },
+    {
+     "anchor": "байдуже (43.8)",
+     "from": 1314,
+     "to": 1380,
+     "lines": [
+      "байдуже, чи підходить"
+     ]
+    },
+    {
+     "anchor": "що з неї взяти (61.7)",
+     "from": 1851,
+     "to": 1947,
+     "lines": [
+      "«що з неї взяти»"
+     ]
     }
    ],
    "collage": [
     {
      "num": "01.",
-     "anchor": "відставка (1.30)",
+     "anchor": "1.3s BL",
      "from": 39,
      "to": 126,
      "caption": "Al Jazeera · Tom's Hardware, 12.11.2026",
      "items": [
       {
-       "file": "news_01.png",
-       "x": 150,
-       "y": 1210,
-       "w": 620,
-       "tilt": -2.2,
+       "file": "gc/news_01.png",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
        "opacity": 1.0,
-       "delayMs": 0
+       "delayMs": 0,
+       "h": 430
       },
       {
-       "file": "news_02.png",
-       "x": 410,
-       "y": 1330,
-       "w": 540,
-       "tilt": 1.8,
-       "opacity": 0.89,
-       "delayMs": 180
+       "file": "gc/news_02.png",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "5.0s BR",
+     "from": 150,
+     "to": 216,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a01.png",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/a02.png",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
       }
      ]
     },
     {
      "num": "02.",
-     "anchor": "повернення (10.30)",
+     "anchor": "10.3s BR",
      "from": 309,
      "to": 402,
      "caption": "Al Jazeera · MPR News, 23.11.2026",
      "items": [
       {
-       "file": "news_03.png",
-       "x": 170,
-       "y": 1230,
-       "w": 580,
-       "tilt": 2.4,
+       "file": "gc/news_03.png",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
        "opacity": 1.0,
-       "delayMs": 0
+       "delayMs": 0,
+       "h": 400
       },
       {
-       "file": "news_04.png",
-       "x": 390,
-       "y": 1350,
-       "w": 660,
+       "file": "gc/news_04.png",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "14.0s TL",
+     "from": 420,
+     "to": 495,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a03.png",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/a04.png",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "03.",
+     "anchor": "17.6s BL",
+     "from": 528,
+     "to": 666,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a05.png",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/a06.png",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "23.4s TR",
+     "from": 702,
+     "to": 780,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a07.png",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/a08.png",
+       "x": 70,
+       "y": 170,
+       "w": 580,
        "tilt": -1.6,
-       "opacity": 0.87,
-       "delayMs": 180
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "26.4s BR",
+     "from": 792,
+     "to": 885,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a09.png",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/a10.png",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "30.9s TL",
+     "from": 927,
+     "to": 1029,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a11.png",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/a12.png",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "04.",
+     "anchor": "34.6s BL",
+     "from": 1038,
+     "to": 1155,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m01.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m02.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "39.1s TR",
+     "from": 1173,
+     "to": 1308,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m03.jpg",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m04.jpg",
+       "x": 70,
+       "y": 170,
+       "w": 580,
+       "tilt": -1.6,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "05.",
+     "anchor": "43.9s B3",
+     "from": 1317,
+     "to": 1380,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m05.jpg",
+       "x": 90,
+       "y": 1195,
+       "w": 520,
+       "tilt": -2.6,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 360
+      },
+      {
+       "file": "ins/m06.jpg",
+       "x": 360,
+       "y": 1290,
+       "w": 500,
+       "tilt": 1.5,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 340
+      },
+      {
+       "file": "ins/m07.jpg",
+       "x": 600,
+       "y": 1380,
+       "w": 520,
+       "tilt": -1.2,
+       "opacity": 0.86,
+       "delayMs": 360,
+       "h": 300
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "47.3s TL",
+     "from": 1419,
+     "to": 1569,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m08.jpg",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/m09.jpg",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "52.6s BR",
+     "from": 1578,
+     "to": 1656,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m10.jpg",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m11.jpg",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "06.",
+     "anchor": "55.9s BL",
+     "from": 1677,
+     "to": 1764,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m12.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m13.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "59.0s TR",
+     "from": 1770,
+     "to": 1845,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m14.jpg",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m15.jpg",
+       "x": 70,
+       "y": 170,
+       "w": 580,
+       "tilt": -1.6,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "61.8s BL",
+     "from": 1854,
+     "to": 1944,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m16.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m17.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "07.",
+     "anchor": "73.0s TL",
+     "from": 2190,
+     "to": 2340,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m18.jpg",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/m19.jpg",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "78.2s BR",
+     "from": 2346,
+     "to": 2538,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m20.jpg",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m21.jpg",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "85.0s TR",
+     "from": 2550,
+     "to": 2715,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m22.jpg",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/a01.png",
+       "x": 70,
+       "y": 170,
+       "w": 580,
+       "tilt": -1.6,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "08.",
+     "anchor": "91.1s BL",
+     "from": 2733,
+     "to": 2859,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a02.png",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/a03.png",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "95.7s BR",
+     "from": 2871,
+     "to": 3018,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a04.png",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/a05.png",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "09.",
+     "anchor": "101.0s B3",
+     "from": 3030,
+     "to": 3132,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a06.png",
+       "x": 90,
+       "y": 1195,
+       "w": 520,
+       "tilt": -2.6,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 360
+      },
+      {
+       "file": "ins/a07.png",
+       "x": 360,
+       "y": 1290,
+       "w": 500,
+       "tilt": 1.5,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 340
+      },
+      {
+       "file": "ins/a08.png",
+       "x": 600,
+       "y": 1380,
+       "w": 520,
+       "tilt": -1.2,
+       "opacity": 0.86,
+       "delayMs": 360,
+       "h": 300
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "105.0s TL",
+     "from": 3150,
+     "to": 3315,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a09.png",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/a10.png",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "10.",
+     "anchor": "111.0s BR",
+     "from": 3330,
+     "to": 3555,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a11.png",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/a12.png",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "119.0s TR",
+     "from": 3570,
+     "to": 3804,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m01.jpg",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m02.jpg",
+       "x": 70,
+       "y": 170,
+       "w": 580,
+       "tilt": -1.6,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "127.2s BL",
+     "from": 3816,
+     "to": 3930,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m03.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m04.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
       }
      ]
     }
@@ -259,9 +1005,829 @@
       "А які напрямки",
       "пробували ви?"
      ]
+    },
+    {
+     "anchor": "не в таланті (11.6)",
+     "from": 348,
+     "to": 438,
+     "lines": [
+      "справа не в таланті"
+     ]
+    },
+    {
+     "anchor": "два стільці (21.5)",
+     "from": 645,
+     "to": 735,
+     "lines": [
+      "два стільці",
+      "в одному проєкті"
+     ]
+    },
+    {
+     "anchor": "хаотичний (87.0)",
+     "from": 2610,
+     "to": 2682,
+     "lines": [
+      "ринок хаотичний"
+     ]
     }
    ],
-   "collage": [],
+   "collage": [
+    {
+     "num": "01.",
+     "anchor": "0.6s BL",
+     "from": 18,
+     "to": 129,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m05.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m06.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "4.6s BR",
+     "from": 138,
+     "to": 240,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m07.jpg",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m08.jpg",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "02.",
+     "anchor": "8.3s B3",
+     "from": 249,
+     "to": 342,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m09.jpg",
+       "x": 90,
+       "y": 1195,
+       "w": 520,
+       "tilt": -2.6,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 360
+      },
+      {
+       "file": "ins/m10.jpg",
+       "x": 360,
+       "y": 1290,
+       "w": 500,
+       "tilt": 1.5,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 340
+      },
+      {
+       "file": "ins/m11.jpg",
+       "x": 600,
+       "y": 1380,
+       "w": 520,
+       "tilt": -1.2,
+       "opacity": 0.86,
+       "delayMs": 360,
+       "h": 300
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "11.7s BL",
+     "from": 351,
+     "to": 462,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m12.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m13.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "15.7s BR",
+     "from": 471,
+     "to": 567,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m14.jpg",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m15.jpg",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "19.1s BL",
+     "from": 573,
+     "to": 636,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m16.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m17.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "03.",
+     "anchor": "21.5s B3",
+     "from": 645,
+     "to": 732,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m18.jpg",
+       "x": 90,
+       "y": 1195,
+       "w": 520,
+       "tilt": -2.6,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 360
+      },
+      {
+       "file": "ins/m19.jpg",
+       "x": 360,
+       "y": 1290,
+       "w": 500,
+       "tilt": 1.5,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 340
+      },
+      {
+       "file": "ins/m20.jpg",
+       "x": 600,
+       "y": 1380,
+       "w": 520,
+       "tilt": -1.2,
+       "opacity": 0.86,
+       "delayMs": 360,
+       "h": 300
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "25.4s BR",
+     "from": 762,
+     "to": 870,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m21.jpg",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m22.jpg",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "30.9s BL",
+     "from": 927,
+     "to": 1029,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a01.png",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/a02.png",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "04.",
+     "anchor": "34.6s TL",
+     "from": 1038,
+     "to": 1140,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a03.png",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/a04.png",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "38.2s TR",
+     "from": 1146,
+     "to": 1245,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a05.png",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/a06.png",
+       "x": 70,
+       "y": 170,
+       "w": 580,
+       "tilt": -1.6,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "05.",
+     "anchor": "41.8s BR",
+     "from": 1254,
+     "to": 1380,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a07.png",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/a08.png",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "06.",
+     "anchor": "48.2s TL",
+     "from": 1446,
+     "to": 1554,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a09.png",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/a10.png",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "52.8s BL",
+     "from": 1584,
+     "to": 1683,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a11.png",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/a12.png",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "07.",
+     "anchor": "56.4s TR",
+     "from": 1692,
+     "to": 1800,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m01.jpg",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m02.jpg",
+       "x": 70,
+       "y": 170,
+       "w": 580,
+       "tilt": -1.6,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "60.2s BR",
+     "from": 1806,
+     "to": 1893,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m03.jpg",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m04.jpg",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "63.4s TL",
+     "from": 1902,
+     "to": 1968,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m05.jpg",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/m06.jpg",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "08.",
+     "anchor": "66.0s TR",
+     "from": 1980,
+     "to": 2130,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m07.jpg",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m08.jpg",
+       "x": 70,
+       "y": 170,
+       "w": 580,
+       "tilt": -1.6,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "71.4s BL",
+     "from": 2142,
+     "to": 2253,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m09.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m10.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "09.",
+     "anchor": "75.4s B3",
+     "from": 2262,
+     "to": 2355,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m11.jpg",
+       "x": 90,
+       "y": 1195,
+       "w": 520,
+       "tilt": -2.6,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 360
+      },
+      {
+       "file": "ins/m12.jpg",
+       "x": 360,
+       "y": 1290,
+       "w": 500,
+       "tilt": 1.5,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 340
+      },
+      {
+       "file": "ins/m13.jpg",
+       "x": 600,
+       "y": 1380,
+       "w": 520,
+       "tilt": -1.2,
+       "opacity": 0.86,
+       "delayMs": 360,
+       "h": 300
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "78.8s TL",
+     "from": 2364,
+     "to": 2514,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m14.jpg",
+       "x": 120,
+       "y": 70,
+       "w": 560,
+       "tilt": -2.0,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 420
+      },
+      {
+       "file": "ins/m15.jpg",
+       "x": 420,
+       "y": 150,
+       "w": 500,
+       "tilt": 1.9,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "84.0s BR",
+     "from": 2520,
+     "to": 2604,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m16.jpg",
+       "x": 300,
+       "y": 1205,
+       "w": 560,
+       "tilt": 2.1,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m17.jpg",
+       "x": 60,
+       "y": 1320,
+       "w": 600,
+       "tilt": -1.8,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "87.1s BL",
+     "from": 2613,
+     "to": 2679,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m18.jpg",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/m19.jpg",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    },
+    {
+     "num": "10.",
+     "anchor": "89.6s TR",
+     "from": 2688,
+     "to": 2790,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m20.jpg",
+       "x": 380,
+       "y": 70,
+       "w": 540,
+       "tilt": 2.2,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 400
+      },
+      {
+       "file": "ins/m21.jpg",
+       "x": 70,
+       "y": 170,
+       "w": 580,
+       "tilt": -1.6,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 350
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "93.2s B3",
+     "from": 2796,
+     "to": 2919,
+     "caption": "The Met · Open Access",
+     "items": [
+      {
+       "file": "ins/m22.jpg",
+       "x": 90,
+       "y": 1195,
+       "w": 520,
+       "tilt": -2.6,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 360
+      },
+      {
+       "file": "ins/a01.png",
+       "x": 360,
+       "y": 1290,
+       "w": 500,
+       "tilt": 1.5,
+       "opacity": 0.9,
+       "delayMs": 180,
+       "h": 340
+      },
+      {
+       "file": "ins/a02.png",
+       "x": 600,
+       "y": 1380,
+       "w": 520,
+       "tilt": -1.2,
+       "opacity": 0.86,
+       "delayMs": 360,
+       "h": 300
+      }
+     ]
+    },
+    {
+     "num": "",
+     "anchor": "97.6s BL",
+     "from": 2928,
+     "to": 2976,
+     "caption": "",
+     "items": [
+      {
+       "file": "ins/a03.png",
+       "x": 120,
+       "y": 1200,
+       "w": 600,
+       "tilt": -2.3,
+       "opacity": 1.0,
+       "delayMs": 0,
+       "h": 430
+      },
+      {
+       "file": "ins/a04.png",
+       "x": 430,
+       "y": 1310,
+       "w": 520,
+       "tilt": 1.7,
+       "opacity": 0.88,
+       "delayMs": 180,
+       "h": 370
+      }
+     ]
+    }
+   ],
    "svg": [
     {
      "kind": "flat",

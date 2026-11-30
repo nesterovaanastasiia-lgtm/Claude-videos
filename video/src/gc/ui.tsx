@@ -213,11 +213,12 @@ const Piece: React.FC<{
   x: number;
   y: number;
   w: number;
+  h: number;
   tilt: number;
   opacity: number;
   delay: number;
   life: number;
-}> = ({ file, x, y, w, tilt, opacity, delay, life }) => {
+}> = ({ file, x, y, w, h, tilt, opacity, delay, life }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { o, dy } = useReveal(delay, life - delay);
@@ -233,6 +234,7 @@ const Piece: React.FC<{
         left: x,
         top: y,
         width: w,
+        height: h,
         opacity: o * opacity,
         rotate: `${tilt}deg`,
         translate: `0px ${dy}px`,
@@ -243,8 +245,16 @@ const Piece: React.FC<{
       }}
     >
       <Img
-        src={staticFile(`gc/${file}`)}
-        style={{ width: "100%", display: "block", scale: String(scale), transformOrigin: "center" }}
+        src={staticFile(file)}
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          objectPosition: "center",
+          display: "block",
+          scale: String(scale),
+          transformOrigin: "center",
+        }}
         // eslint-disable-next-line @typescript-eslint/no-unused-vars
         onError={() => undefined}
       />
@@ -261,6 +271,7 @@ export const Collage: React.FC<{
     x: number;
     y: number;
     w: number;
+    h: number;
     tilt: number;
     opacity: number;
     delayMs: number;

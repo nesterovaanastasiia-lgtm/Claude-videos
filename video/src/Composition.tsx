@@ -1,4 +1,5 @@
 import { Composition } from "remotion";
+import { Catwalk, CP_FRAMES, GC_FRAMES, GlassCliff } from "./gc/Reels";
 import { Reel } from "./Reel";
 import { COFFEE_DURATION, CoffeeReel } from "./coffee/CoffeeReel";
 import { BL_DURATION, BlReel } from "./bl/BlReel";
@@ -12,6 +13,10 @@ import { TRADES_DURATION, TradesReel } from "./trades/TradesReel";
 export const MyComposition = () => {
   return (
     <>
+      <Composition id="GlassCliff" component={GlassCliff}
+        durationInFrames={GC_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Catwalk" component={Catwalk}
+        durationInFrames={CP_FRAMES} fps={30} width={1080} height={1920} />
       <Composition
         id="Reel"
         component={Reel}

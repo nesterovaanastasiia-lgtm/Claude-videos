@@ -1,0 +1,310 @@
+{
+ "blocks": [
+  {
+   "composition": "GlassCliff",
+   "source": "gc-source.mov",
+   "fps": 30,
+   "durationSec": 131.4,
+   "durationInFrames": 3942,
+   "faceBox": {
+    "x": [
+     340,
+     740
+    ],
+    "y": [
+     560,
+     1160
+    ]
+   },
+   "text": [
+    {
+     "anchor": "Хуанг (0.86)",
+     "from": 26,
+     "to": 123,
+     "lines": [
+      "Дженсен Хуанг",
+      "CEO Nvidia, 33 роки"
+     ],
+     "note": "( пішов 12 листопада )",
+     "notePos": "under"
+    },
+    {
+     "anchor": "Крес (5.40)",
+     "from": 132,
+     "to": 213,
+     "lines": [
+      "Колетт Кресс",
+      "фінансова директорка"
+     ]
+    },
+    {
+     "anchor": "11 днів (10.14)",
+     "from": 304,
+     "to": 399,
+     "lines": [
+      "11 днів"
+     ],
+     "punch": true,
+     "size": 120,
+     "align": "center"
+    },
+    {
+     "anchor": "керма/проблеми (17.0)",
+     "from": 510,
+     "to": 672,
+     "lines": [
+      "скляна скеля"
+     ],
+     "note": "( glass cliff )",
+     "notePos": "side"
+    },
+    {
+     "anchor": "сигнал (34.54)",
+     "from": 1036,
+     "to": 1158,
+     "lines": [
+      "сигнал змін",
+      "для ринку"
+     ]
+    },
+    {
+     "anchor": "списати (57.80)",
+     "from": 1674,
+     "to": 1767,
+     "lines": [
+      "і є на кого",
+      "списати"
+     ]
+    },
+    {
+     "anchor": "Чому (90.98)",
+     "from": 2729,
+     "to": 3138,
+     "stack": true,
+     "steps": [
+      {
+       "at": 2729,
+       "line": "чому місце вільне"
+      },
+      {
+       "at": 2866,
+       "line": "що вважається успіхом"
+      },
+      {
+       "at": 2953,
+       "line": "що я отримую разом з відповідальністю"
+      }
+     ]
+    }
+   ],
+   "collage": [
+    {
+     "num": "01.",
+     "anchor": "відставка (1.30)",
+     "from": 39,
+     "to": 126,
+     "caption": "Al Jazeera · Tom's Hardware, 12.11.2026",
+     "items": [
+      {
+       "file": "news_01.png",
+       "x": 150,
+       "y": 1210,
+       "w": 620,
+       "tilt": -2.2,
+       "opacity": 1.0,
+       "delayMs": 0
+      },
+      {
+       "file": "news_02.png",
+       "x": 410,
+       "y": 1330,
+       "w": 540,
+       "tilt": 1.8,
+       "opacity": 0.89,
+       "delayMs": 180
+      }
+     ]
+    },
+    {
+     "num": "02.",
+     "anchor": "повернення (10.30)",
+     "from": 309,
+     "to": 402,
+     "caption": "Al Jazeera · MPR News, 23.11.2026",
+     "items": [
+      {
+       "file": "news_03.png",
+       "x": 170,
+       "y": 1230,
+       "w": 580,
+       "tilt": 2.4,
+       "opacity": 1.0,
+       "delayMs": 0
+      },
+      {
+       "file": "news_04.png",
+       "x": 390,
+       "y": 1350,
+       "w": 660,
+       "tilt": -1.6,
+       "opacity": 0.87,
+       "delayMs": 180
+      }
+     ]
+    }
+   ],
+   "noInserts": [
+    {
+     "from": 1955,
+     "to": 2172,
+     "why": "«зсередини це виглядає як визнання» — тільки обличчя"
+    }
+   ],
+   "punch": [
+    {
+     "at": 304,
+     "holdSec": 2.0,
+     "to": 1.1
+    }
+   ]
+  },
+  {
+   "composition": "Catwalk",
+   "source": "cp-source.mov",
+   "fps": 30,
+   "durationSec": 99.28,
+   "durationInFrames": 2978,
+   "faceBox": {
+    "x": [
+     613,
+     957
+    ],
+    "y": [
+     565,
+     1130
+    ]
+   },
+   "text": [
+    {
+     "anchor": "Кетрол (4.46)",
+     "from": 134,
+     "to": 336,
+     "punch": true,
+     "pair": true,
+     "steps": [
+      {
+       "at": 134,
+       "line": "Кеттролл — просила $1 млн",
+       "size": 46,
+       "dx": 0
+      },
+      {
+       "at": 177,
+       "line": "Паркер — $3,2 млн",
+       "size": 55,
+       "dx": 70
+      },
+      {
+       "at": 539,
+       "line": "+ продюсерка",
+       "size": 46,
+       "dx": 140,
+       "gold": true
+      }
+     ],
+     "holdTo": 636
+    },
+    {
+     "anchor": "роль/актив (25.26)",
+     "from": 758,
+     "to": 870,
+     "steps": [
+      {
+       "at": 758,
+       "line": "роль"
+      },
+      {
+       "at": 791,
+       "line": "актив"
+      }
+     ],
+     "stack": true
+    },
+    {
+     "anchor": "розпорошуйся (30.84)",
+     "from": 925,
+     "to": 1032,
+     "lines": [
+      "«Не розпорошуйся»"
+     ],
+     "serif": true,
+     "size": 52,
+     "align": "center"
+    },
+    {
+     "anchor": "півроку (52.72)",
+     "from": 1582,
+     "to": 1686,
+     "lines": [
+      "6 місяців"
+     ],
+     "note": "( і жодного сигналу )",
+     "notePos": "under"
+    },
+    {
+     "anchor": "пробували (98.40)",
+     "from": 2952,
+     "to": 2978,
+     "lines": [
+      "А які напрямки",
+      "пробували ви?"
+     ]
+    }
+   ],
+   "collage": [],
+   "svg": [
+    {
+     "kind": "flat",
+     "anchor": "один напрямок (47.98)",
+     "from": 1439,
+     "to": 1560,
+     "drawMs": 1000,
+     "lines": [
+      {
+       "shape": "flat",
+       "color": "cream"
+      }
+     ]
+    },
+    {
+     "kind": "three",
+     "anchor": "декілька напрямків (65.78)",
+     "from": 1973,
+     "to": 2136,
+     "drawMs": 1000,
+     "lines": [
+      {
+       "shape": "down",
+       "color": "cream"
+      },
+      {
+       "shape": "flat",
+       "color": "cream"
+      },
+      {
+       "shape": "up",
+       "color": "gold"
+      }
+     ]
+    }
+   ],
+   "punch": [
+    {
+     "at": 134,
+     "holdSec": 2.0,
+     "to": 1.1
+    }
+   ]
+  }
+ ]
+}

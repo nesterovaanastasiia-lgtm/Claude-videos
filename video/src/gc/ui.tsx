@@ -48,7 +48,12 @@ export const useReveal = (delay: number, life?: number) => {
  * The very weak darkening the brief asks for on bright backgrounds: a blurred
  * rectangle at 15%, never a solid plate.
  */
-const Scrim: React.FC<{ w: number; h: number; cx?: number }> = ({ w, h, cx = 34 }) => (
+export const Scrim: React.FC<{ w: number; h: number; cx?: number; strong?: boolean }> = ({
+  w,
+  h,
+  cx = 34,
+  strong,
+}) => (
   <div
     style={{
       position: "absolute",
@@ -56,8 +61,10 @@ const Scrim: React.FC<{ w: number; h: number; cx?: number }> = ({ w, h, cx = 34 
       top: -110,
       width: w + 300,
       height: h + 220,
-      background: `radial-gradient(ellipse at ${cx}% 50%, rgba(14,14,16,0.34) 0%, rgba(14,14,16,0.20) 48%, rgba(14,14,16,0) 76%)`,
-      filter: "blur(34px)",
+      background: strong
+        ? `radial-gradient(ellipse at ${cx}% 50%, rgba(12,12,14,0.70) 0%, rgba(12,12,14,0.52) 52%, rgba(12,12,14,0) 82%)`
+        : `radial-gradient(ellipse at ${cx}% 50%, rgba(14,14,16,0.34) 0%, rgba(14,14,16,0.20) 48%, rgba(14,14,16,0) 76%)`,
+      filter: strong ? "blur(46px)" : "blur(34px)",
       pointerEvents: "none",
     }}
   />

@@ -1,0 +1,734 @@
+{
+ "source": "zm-source.mov",
+ "durationInFrames": 3805,
+ "collage": [
+  {
+   "num": "01.",
+   "anchor": "0.6s L2",
+   "from": 18,
+   "to": 159,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a01.png",
+     "x": 100,
+     "y": 1010,
+     "w": 600,
+     "h": 420,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a02.png",
+     "x": 410,
+     "y": 1150,
+     "w": 520,
+     "h": 380,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "22.5s R2",
+   "from": 675,
+   "to": 780,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a03.png",
+     "x": 300,
+     "y": 1020,
+     "w": 560,
+     "h": 400,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a04.png",
+     "x": 70,
+     "y": 1170,
+     "w": 600,
+     "h": 370,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "02.",
+   "anchor": "27.6s L3",
+   "from": 828,
+   "to": 957,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a05.png",
+     "x": 90,
+     "y": 1000,
+     "w": 520,
+     "h": 350,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a06.png",
+     "x": 350,
+     "y": 1110,
+     "w": 500,
+     "h": 330,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    },
+    {
+     "file": "ins/a07.png",
+     "x": 590,
+     "y": 1230,
+     "w": 520,
+     "h": 300,
+     "tilt": -1.4,
+     "opacity": 0.86,
+     "delayMs": 360
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "32.1s W1",
+   "from": 963,
+   "to": 1032,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a08.png",
+     "x": 120,
+     "y": 1060,
+     "w": 760,
+     "h": 430,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "34.7s R2",
+   "from": 1041,
+   "to": 1152,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a09.png",
+     "x": 300,
+     "y": 1020,
+     "w": 560,
+     "h": 400,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a10.png",
+     "x": 70,
+     "y": 1170,
+     "w": 600,
+     "h": 370,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "03.",
+   "anchor": "38.7s L2",
+   "from": 1161,
+   "to": 1272,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a11.png",
+     "x": 100,
+     "y": 1010,
+     "w": 600,
+     "h": 420,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a12.png",
+     "x": 410,
+     "y": 1150,
+     "w": 520,
+     "h": 380,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "42.6s R1",
+   "from": 1278,
+   "to": 1341,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m01.jpg",
+     "x": 260,
+     "y": 1040,
+     "w": 700,
+     "h": 460,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "45.1s L3",
+   "from": 1353,
+   "to": 1482,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m02.jpg",
+     "x": 90,
+     "y": 1000,
+     "w": 520,
+     "h": 350,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/m03.jpg",
+     "x": 350,
+     "y": 1110,
+     "w": 500,
+     "h": 330,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    },
+    {
+     "file": "ins/m04.jpg",
+     "x": 590,
+     "y": 1230,
+     "w": 520,
+     "h": 300,
+     "tilt": -1.4,
+     "opacity": 0.86,
+     "delayMs": 360
+    }
+   ]
+  },
+  {
+   "num": "04.",
+   "anchor": "49.8s R2",
+   "from": 1494,
+   "to": 1590,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m05.jpg",
+     "x": 300,
+     "y": 1020,
+     "w": 560,
+     "h": 400,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/m06.jpg",
+     "x": 70,
+     "y": 1170,
+     "w": 600,
+     "h": 370,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "53.2s W1",
+   "from": 1596,
+   "to": 1626,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m07.jpg",
+     "x": 120,
+     "y": 1060,
+     "w": 760,
+     "h": 430,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "54.5s L2",
+   "from": 1635,
+   "to": 1710,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m08.jpg",
+     "x": 100,
+     "y": 1010,
+     "w": 600,
+     "h": 420,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/m09.jpg",
+     "x": 410,
+     "y": 1150,
+     "w": 520,
+     "h": 380,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "05.",
+   "anchor": "57.5s R1",
+   "from": 1725,
+   "to": 1788,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m10.jpg",
+     "x": 260,
+     "y": 1040,
+     "w": 700,
+     "h": 460,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "62.4s R2",
+   "from": 1872,
+   "to": 1980,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m11.jpg",
+     "x": 300,
+     "y": 1020,
+     "w": 560,
+     "h": 400,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/m12.jpg",
+     "x": 70,
+     "y": 1170,
+     "w": 600,
+     "h": 370,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "66.2s L3",
+   "from": 1986,
+   "to": 2070,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m13.jpg",
+     "x": 90,
+     "y": 1000,
+     "w": 520,
+     "h": 350,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/m14.jpg",
+     "x": 350,
+     "y": 1110,
+     "w": 500,
+     "h": 330,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    },
+    {
+     "file": "ins/m15.jpg",
+     "x": 590,
+     "y": 1230,
+     "w": 520,
+     "h": 300,
+     "tilt": -1.4,
+     "opacity": 0.86,
+     "delayMs": 360
+    }
+   ]
+  },
+  {
+   "num": "06.",
+   "anchor": "83.4s L2",
+   "from": 2502,
+   "to": 2610,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m16.jpg",
+     "x": 100,
+     "y": 1010,
+     "w": 600,
+     "h": 420,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/m17.jpg",
+     "x": 410,
+     "y": 1150,
+     "w": 520,
+     "h": 380,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "87.2s R2",
+   "from": 2616,
+   "to": 2724,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m18.jpg",
+     "x": 300,
+     "y": 1020,
+     "w": 560,
+     "h": 400,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/m19.jpg",
+     "x": 70,
+     "y": 1170,
+     "w": 600,
+     "h": 370,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "103.1s L3",
+   "from": 3093,
+   "to": 3180,
+   "caption": "The Met · Open Access",
+   "items": [
+    {
+     "file": "ins/m20.jpg",
+     "x": 90,
+     "y": 1000,
+     "w": 520,
+     "h": 350,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/m21.jpg",
+     "x": 350,
+     "y": 1110,
+     "w": 500,
+     "h": 330,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    },
+    {
+     "file": "ins/m22.jpg",
+     "x": 590,
+     "y": 1230,
+     "w": 520,
+     "h": 300,
+     "tilt": -1.4,
+     "opacity": 0.86,
+     "delayMs": 360
+    }
+   ]
+  },
+  {
+   "num": "07.",
+   "anchor": "106.2s W1",
+   "from": 3186,
+   "to": 3258,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a01.png",
+     "x": 120,
+     "y": 1060,
+     "w": 760,
+     "h": 430,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "109.4s R1",
+   "from": 3282,
+   "to": 3330,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a02.png",
+     "x": 260,
+     "y": 1040,
+     "w": 700,
+     "h": 460,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "111.2s L2",
+   "from": 3336,
+   "to": 3420,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a03.png",
+     "x": 100,
+     "y": 1010,
+     "w": 600,
+     "h": 420,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a04.png",
+     "x": 410,
+     "y": 1150,
+     "w": 520,
+     "h": 380,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "08.",
+   "anchor": "114.2s R2",
+   "from": 3426,
+   "to": 3495,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a05.png",
+     "x": 300,
+     "y": 1020,
+     "w": 560,
+     "h": 400,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a06.png",
+     "x": 70,
+     "y": 1170,
+     "w": 600,
+     "h": 370,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "116.8s L3",
+   "from": 3504,
+   "to": 3612,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a07.png",
+     "x": 90,
+     "y": 1000,
+     "w": 520,
+     "h": 350,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a08.png",
+     "x": 350,
+     "y": 1110,
+     "w": 500,
+     "h": 330,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    },
+    {
+     "file": "ins/a09.png",
+     "x": 590,
+     "y": 1230,
+     "w": 520,
+     "h": 300,
+     "tilt": -1.4,
+     "opacity": 0.86,
+     "delayMs": 360
+    }
+   ]
+  },
+  {
+   "num": "",
+   "anchor": "120.6s L2",
+   "from": 3618,
+   "to": 3723,
+   "caption": "",
+   "items": [
+    {
+     "file": "ins/a10.png",
+     "x": 100,
+     "y": 1010,
+     "w": 600,
+     "h": 420,
+     "tilt": -2.3,
+     "opacity": 1.0,
+     "delayMs": 0
+    },
+    {
+     "file": "ins/a11.png",
+     "x": 410,
+     "y": 1150,
+     "w": 520,
+     "h": 380,
+     "tilt": 1.8,
+     "opacity": 0.89,
+     "delayMs": 180
+    }
+   ]
+  }
+ ],
+ "charts": [
+  {
+   "kind": "name",
+   "from": 177,
+   "to": 282
+  },
+  {
+   "kind": "twocols",
+   "from": 294,
+   "to": 663
+  },
+  {
+   "kind": "test",
+   "from": 1800,
+   "to": 1863
+  },
+  {
+   "kind": "rank",
+   "from": 2082,
+   "to": 2490,
+   "stepSec": 1.35
+  },
+  {
+   "kind": "gap",
+   "from": 2742,
+   "to": 3084,
+   "stepSec": 4.0
+  },
+  {
+   "kind": "final",
+   "from": 3732,
+   "to": 3804
+  }
+ ],
+ "punch": [
+  {
+   "at": 129,
+   "holdSec": 2.0,
+   "to": 1.1
+  },
+  {
+   "at": 801,
+   "holdSec": 2.0,
+   "to": 1.1
+  },
+  {
+   "at": 2082,
+   "holdSec": 2.0,
+   "to": 1.1
+  },
+  {
+   "at": 2499,
+   "holdSec": 2.0,
+   "to": 1.1
+  },
+  {
+   "at": 3087,
+   "holdSec": 2.0,
+   "to": 1.1
+  },
+  {
+   "at": 3396,
+   "holdSec": 2.0,
+   "to": 1.1
+  },
+  {
+   "at": 3732,
+   "holdSec": 2.0,
+   "to": 1.1
+  }
+ ]
+}

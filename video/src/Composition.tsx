@@ -3,6 +3,7 @@ import { Catwalk, CP_FRAMES, GC_FRAMES, GlassCliff } from "./gc/Reels";
 import { VALUES_FRAMES, ValuesReel } from "./gc/ValuesReel";
 import { PK_FRAMES, PkReel } from "./pk/PkReel";
 import { PN_FRAMES, PinkReel } from "./pn/PinkReel";
+import { GucciReel, PG_FRAMES, PT_FRAMES, TestReel } from "./pg/GucciReel";
 import { Reel } from "./Reel";
 import { COFFEE_DURATION, CoffeeReel } from "./coffee/CoffeeReel";
 import { BL_DURATION, BlReel } from "./bl/BlReel";
@@ -16,6 +17,10 @@ import { TRADES_DURATION, TradesReel } from "./trades/TradesReel";
 export const MyComposition = () => {
   return (
     <>
+      <Composition id="GucciReel" component={GucciReel}
+        durationInFrames={PG_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="TestReel" component={TestReel}
+        durationInFrames={PT_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="PinkReel" component={PinkReel}
         durationInFrames={PN_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="PkReel" component={PkReel}

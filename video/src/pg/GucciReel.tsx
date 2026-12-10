@@ -9,7 +9,7 @@ import {
   staticFile,
   useCurrentFrame,
 } from "remotion";
-import { Cut, Fact, Final, Punch, Soft, Tally } from "./Cards";
+import { Cut, Doc, Fact, Final, Punch, Soft, Tally } from "./Cards";
 import { useReveal } from "../gc/ui";
 import { FPS } from "../gc/theme";
 import withP from "../../pg-overlays.json";
@@ -94,6 +94,12 @@ const render = (b: Beat, life: number) => {
         <Cut file={g<string>("file")!} x={g<number>("x")!} y={g<number>("y")!}
           w={g<number>("w")!} h={g<number>("h")} tilt={g<number>("tilt", 0)}
           caption={g<string>("caption")} life={life} />
+      );
+    case "doc":
+      return (
+        <Doc kind={g<"cv" | "contract" | "share" | "years">("doc")!} x={g<number>("x")!}
+          y={g<number>("y")!} w={g<number>("w")!} h={g<number>("h")!}
+          tilt={g<number>("tilt", 0)} life={life} />
       );
     case "ins":
       return (

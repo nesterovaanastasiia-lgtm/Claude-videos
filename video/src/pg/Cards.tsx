@@ -265,3 +265,120 @@ export const Final: React.FC<{ lines: string[]; life: number }> = ({ lines, life
     </div>
   );
 };
+
+/**
+ * Drawn paper, not borrowed texture: each sheet states one of the things her
+ * investment does not have.
+ */
+export const Doc: React.FC<{
+  kind: "cv" | "contract" | "share" | "years";
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  tilt?: number;
+  life: number;
+}> = ({ kind, x, y, w, h, tilt = 0, life }) => {
+  const frame = useCurrentFrame();
+  const { o, dy } = useReveal(0, life);
+  const mark = interpolate(frame, [10, 28], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: x,
+        top: y,
+        width: w,
+        height: h,
+        opacity: o,
+        rotate: `${tilt}deg`,
+        translate: `0px ${dy}px`,
+        background: "#F4F1EA",
+        borderRadius: 6,
+        boxShadow: "0 26px 70px rgba(10,10,12,0.5)",
+        padding: "30px 32px",
+        boxSizing: "border-box",
+        overflow: "hidden",
+      }}
+    >
+      <div
+        style={{
+          fontFamily: SANS,
+          fontWeight: 800,
+          fontSize: 21,
+          letterSpacing: 2.6,
+          color: "rgba(20,20,22,0.55)",
+          textTransform: "uppercase",
+        }}
+      >
+        {kind === "cv" ? "резюме" : kind === "contract" ? "договір" : kind === "share" ? "частка" : "роки"}
+      </div>
+
+      {kind === "share" ? (
+        <div style={{ marginTop: 54, textAlign: "center" }}>
+          <div style={{ fontFamily: MEME, fontWeight: 700, fontSize: 150, color: OXBLOOD, lineHeight: 1 }}>
+            0%
+          </div>
+          <div style={{ fontFamily: SANS, fontSize: 26, color: "rgba(20,20,22,0.6)", marginTop: 14 }}>
+            твоя доля в проєкті
+          </div>
+        </div>
+      ) : kind === "years" ? (
+        <div style={{ marginTop: 40, display: "flex", flexWrap: "wrap", gap: 9 }}>
+          {Array.from({ length: 10 }).map((_, i) => (
+            <div
+              key={i}
+              style={{
+                width: 20,
+                height: 58,
+                background: i / 10 < mark ? OXBLOOD : "rgba(20,20,22,0.14)",
+                transform: `rotate(${i % 5 === 4 ? -58 : 0}deg)`,
+              }}
+            />
+          ))}
+          <div style={{ fontFamily: SANS, fontSize: 26, color: "rgba(20,20,22,0.6)", marginTop: 18, width: "100%" }}>
+            10 років, яких немає чим підтвердити
+          </div>
+        </div>
+      ) : (
+        <div style={{ marginTop: 34 }}>
+          {[0.9, 0.72, 0.84, 0.6].map((wd, i) => (
+            <div
+              key={i}
+              style={{
+                width: `${wd * 100}%`,
+                height: 9,
+                borderRadius: 5,
+                background: "rgba(20,20,22,0.16)",
+                marginBottom: 16,
+              }}
+            />
+          ))}
+          <div
+            style={{
+              marginTop: 26,
+              borderTop: `3px dashed rgba(142,43,52,${0.3 + 0.6 * mark})`,
+              paddingTop: 16,
+            }}
+          >
+            <div
+              style={{
+                fontFamily: SANS,
+                fontWeight: 700,
+                fontSize: 28,
+                color: OXBLOOD,
+                opacity: mark,
+              }}
+            >
+              {kind === "cv" ? "твого рядка тут немає" : "підпису немає"}
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};

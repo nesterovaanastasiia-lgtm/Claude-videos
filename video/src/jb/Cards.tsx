@@ -1,6 +1,6 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame } from "remotion";
-import { ACCENT, Card, FPS, GREEN, INK, MUTED, PAPER, RED, Reveal, SANS, SCRIPT, scriptShadow, shadowText, Sticker, usePop } from "./ui";
+import { ACCENT, Card, FPS, GOLD, GREEN, INK, MUTED, PAPER, RED, WOOD, Reveal, SANS, SCRIPT, scriptShadow, shadowText, Sticker, usePop } from "./ui";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -20,12 +20,13 @@ export const KcalCounter: React.FC<{ dur: number; countAt: number }> = ({ dur, c
         style={{
           fontFamily: SCRIPT,
           fontWeight: 700,
-          fontSize: 190,
-          lineHeight: 1,
+          fontSize: 132,
+          lineHeight: 1.15,
+          letterSpacing: -3,
           color: ACCENT,
           textShadow: scriptShadow,
           opacity: interpolate(frame, [countAt, countAt + 4], [0, 1], clamp),
-          transform: `scale(${0.7 + s * 0.3}) rotate(-3deg)`,
+          transform: `scale(${0.7 + s * 0.3})`,
         }}
       >
         {n.toLocaleString("uk-UA").replace(/\u00a0/g, " ")}
@@ -87,7 +88,7 @@ const Row: React.FC<{ icon: string; iconColor: string; text: string; note: strin
     <div style={{ fontSize: 40, fontWeight: 500, whiteSpace: "nowrap", textDecoration: strike ? "line-through" : "none", textDecorationColor: RED }}>
       {text}
     </div>
-    <div style={{ marginLeft: "auto", fontFamily: SCRIPT, fontSize: 46, color: iconColor }}>{note}</div>
+    <div style={{ marginLeft: "auto", fontFamily: SCRIPT, fontWeight: 600, fontSize: 22, letterSpacing: 0.5, textTransform: "uppercase", color: iconColor }}>{note}</div>
   </div>
 );
 
@@ -106,12 +107,12 @@ export const MonthsTitle: React.FC<{ dur: number; at: number[]; label: number; z
               style={{
                 fontFamily: SCRIPT,
                 fontWeight: 700,
-                fontSize: last ? 210 : 150,
+                fontSize: last ? 160 : 110,
                 lineHeight: 1,
-                color: last ? ACCENT : "rgba(42,36,32,0.55)",
+                color: last ? ACCENT : WOOD,
                 textShadow: scriptShadow,
-                opacity: interpolate(frame - at[i], [0, 3], [0, 1], clamp),
-                transform: `translateY(${(1 - s) * 40}px) rotate(${-4 + i * 3}deg)`,
+                transform: `translateY(${(1 - s) * 40}px)`,
+                opacity: (last ? 1 : 0.7) * interpolate(frame - at[i], [0, 3], [0, 1], clamp),
                 alignSelf: "flex-end",
               }}
             >
@@ -149,7 +150,7 @@ export const StagesCard: React.FC<{ dur: number; at: number[]; warnAt: number }>
     <Card dur={dur} top={1110} width={860} tilt={0.8} pad={26}>
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", marginBottom: 8 }}>
         <div style={{ fontSize: 30, color: MUTED, fontWeight: 600, letterSpacing: 2 }}>ЕТАПИ ПОШУКУ РОБОТИ</div>
-        <div style={{ fontFamily: SCRIPT, fontSize: 44, color: ACCENT }}>7 кроків</div>
+        <div style={{ fontFamily: SCRIPT, fontWeight: 600, fontSize: 24, color: WOOD }}>7 кроків</div>
       </div>
       {STAGES.map((t, i) => {
         const w = warnAt + i * 4;
@@ -163,7 +164,7 @@ export const StagesCard: React.FC<{ dur: number; at: number[]; warnAt: number }>
                   width: 46,
                   height: 46,
                   borderRadius: 23,
-                  border: `2.5px solid ${INK}`,
+                  border: `2.5px solid ${GREEN}`,
                   fontSize: 24,
                   fontWeight: 700,
                   display: "flex",
@@ -240,7 +241,7 @@ export const SheetCard: React.FC<{ dur: number; hls: Hl[]; freeAt: number }> = (
             gap: 14,
             padding: "18px 26px",
             borderBottom: "1px solid #E5DED4",
-            background: "#F3EFE8",
+            background: "#E6DCC8",
             borderRadius: "30px 30px 0 0",
           }}
         >
@@ -356,11 +357,11 @@ export const FunnelCard: React.FC<{ dur: number; breakAt: number }> = ({ dur, br
           right: 34,
           top: 14,
           fontFamily: SCRIPT,
-          fontWeight: 700,
-          fontSize: 58,
+          fontWeight: 600,
+          fontSize: 26,
           color: RED,
           opacity: br,
-          transform: `rotate(-6deg) scale(${0.8 + br * 0.2})`,
+          transform: `scale(${0.8 + br * 0.2})`,
         }}
       >
         збій тут ↓
@@ -382,24 +383,25 @@ export const DirectCta: React.FC<{ dur: number }> = ({ dur }) => {
           gap: 22,
           padding: "26px 52px",
           borderRadius: 999,
-          background: "linear-gradient(90deg,#F58529,#DD2A7B 45%,#8134AF 75%,#515BD4)",
-          color: "#fff",
+          background: GREEN,
+          border: `2px solid ${GOLD}`,
+          color: PAPER,
           fontFamily: SANS,
           fontWeight: 700,
           fontSize: 56,
-          boxShadow: "0 18px 44px rgba(130,40,110,0.35)",
+          boxShadow: "0 18px 44px rgba(20,28,22,0.4)",
           transform: `scale(${0.6 + s * 0.4}) translateY(${bob}px)`,
         }}
       >
-        <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinejoin="round">
+        <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#C9A46A" strokeWidth="2" strokeLinejoin="round">
           <path d="M22 2 11 13" />
           <path d="M22 2 15 22 11 13 2 9 22 2z" />
         </svg>
         Пиши в Direct
       </div>
       <Reveal at={10}>
-        <div style={{ marginTop: 26, fontFamily: SCRIPT, fontWeight: 700, fontSize: 64, color: PAPER, textShadow: "0 2px 12px rgba(0,0,0,0.55)" }}>
-          надішлю табличку 📊
+        <div style={{ marginTop: 22, padding: "12px 28px", borderRadius: 14, background: PAPER, border: `1.5px solid ${GOLD}`, fontFamily: SCRIPT, fontWeight: 600, fontSize: 32, color: ACCENT }}>
+          надішлю табличку
         </div>
       </Reveal>
     </div>

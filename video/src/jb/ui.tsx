@@ -5,24 +5,26 @@ import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from
 export const FPS = 30;
 export const S = (sec: number) => Math.round(sec * FPS);
 
-export const SANS = "JbInter";
-export const SCRIPT = "JbCaveat";
+export const SANS = "JbManrope";
+export const SCRIPT = "JbUnbounded";
 
 for (const [family, file] of [
-  [SANS, "inter-cyrillic-wght-normal.woff2"],
-  [SANS, "inter-latin-wght-normal.woff2"],
-  [SCRIPT, "caveat-cyrillic-wght-normal.woff2"],
-  [SCRIPT, "caveat-latin-wght-normal.woff2"],
+  [SANS, "manrope-cyrillic-wght-normal.woff2"],
+  [SANS, "manrope-latin-wght-normal.woff2"],
+  [SCRIPT, "unbounded-cyrillic-wght-normal.woff2"],
+  [SCRIPT, "unbounded-latin-wght-normal.woff2"],
 ] as const) {
   loadFont({ family, url: staticFile(`jb-fonts/${file}`), weight: "100 900" });
 }
 
-export const INK = "#2A2420";
-export const MUTED = "#7A6E64";
-export const ACCENT = "#C98A12";
-export const RED = "#D2463A";
-export const GREEN = "#2F8A55";
-export const PAPER = "#FCFAF6";
+export const INK = "#24302A"; // deep green-black
+export const MUTED = "#8A6A50"; // wood
+export const WOOD = "#7A5238";
+export const ACCENT = "#6E1F26"; // burgundy
+export const RED = "#7A1F27";
+export const GREEN = "#2F4A36";
+export const GOLD = "#C9A46A";
+export const PAPER = "#F2EBDD"; // ivory
 
 /** Pop in with a soft spring, fade out over the last frames of the sequence. */
 export const usePop = (dur: number, delay = 0, out = 8) => {
@@ -38,8 +40,8 @@ export const usePop = (dur: number, delay = 0, out = 8) => {
 };
 
 export const shadowText =
-  "0 0 10px rgba(252,250,246,0.9), 0 0 26px rgba(252,250,246,0.75)";
-export const scriptShadow = "0 2px 0 rgba(255,255,255,0.7), 0 0 14px rgba(252,250,246,0.8)";
+  "0 0 10px rgba(242,235,221,0.95), 0 0 28px rgba(242,235,221,0.8)";
+export const scriptShadow = "0 0 12px rgba(242,235,221,0.95), 0 0 30px rgba(242,235,221,0.8)";
 
 /** Thin sans headline with an optional handwritten accent, set on the light wall above her head. */
 export const TopTitle: React.FC<{
@@ -62,11 +64,11 @@ export const TopTitle: React.FC<{
           key={i}
           style={{
             fontFamily: SANS,
-            fontWeight: 400,
+            fontWeight: 500,
             fontSize: size,
             lineHeight: 1.18,
             color: INK,
-            letterSpacing: -0.5,
+            letterSpacing: -0.8,
             textShadow: shadowText,
             transform: `translateY(${(1 - s) * 24}px)`,
             opacity: interpolate(frame, [i * 4, i * 4 + 6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
@@ -79,17 +81,19 @@ export const TopTitle: React.FC<{
         <div
           style={{
             fontFamily: SCRIPT,
-            fontWeight: 600,
-            fontSize: scriptSize,
-            lineHeight: 1.0,
-            marginTop: 4,
+            fontWeight: 700,
+            fontSize: Math.round(scriptSize * 0.52),
+            lineHeight: 1.1,
+            marginTop: 14,
+            letterSpacing: -1,
             color: scriptColor,
             textShadow: scriptShadow,
-            transform: `scale(${0.8 + sc * 0.2}) rotate(-3deg)`,
+            transform: `scale(${0.85 + sc * 0.15})`,
             clipPath: `inset(0 ${100 - sw}% 0 0)`,
           }}
         >
           {script}
+          <div style={{ margin: "14px auto 0", height: 3, width: `${sw * 1.6}px`, maxWidth: 160, background: GOLD, borderRadius: 2 }} />
         </div>
       ) : null}
     </div>
@@ -116,9 +120,10 @@ export const Card: React.FC<{
         width,
         padding: pad,
         background: PAPER,
-        borderRadius: 30,
-        boxShadow: "0 24px 60px rgba(40,30,20,0.28), 0 4px 14px rgba(40,30,20,0.16)",
-        transform: `translateY(${(1 - s) * 60}px) scale(${0.9 + s * 0.1}) rotate(${tilt}deg)`,
+        borderRadius: 26,
+        border: `1.5px solid ${GOLD}`,
+        boxShadow: "0 24px 60px rgba(20,28,22,0.32), 0 4px 14px rgba(20,28,22,0.18)",
+        transform: `translateY(${(1 - s) * 60}px) scale(${0.9 + s * 0.1}) rotate(${tilt * 0.3}deg)`,
         opacity,
         fontFamily: SANS,
         color: INK,
@@ -158,9 +163,10 @@ export const Pill: React.FC<{ emoji: string; text: string; at: number; tilt?: nu
         borderRadius: 999,
         boxShadow: "0 14px 34px rgba(40,30,20,0.22)",
         fontFamily: SANS,
-        fontWeight: 500,
-        fontSize: 46,
+        fontWeight: 600,
+        fontSize: 44,
         color: INK,
+        border: `1.5px solid ${GOLD}`,
         opacity: o,
         transform: `scale(${0.6 + s * 0.4}) rotate(${tilt}deg)`,
       }}
@@ -187,16 +193,16 @@ export const Sticker: React.FC<{ text: string; at: number; color?: string; tilt?
         display: "inline-block",
         padding: "14px 30px",
         background: color,
-        color: "#fff",
-        borderRadius: 16,
-        fontFamily: SANS,
-        fontWeight: 800,
-        fontSize: size,
-        letterSpacing: 1,
+        borderRadius: 14,
+        fontFamily: SCRIPT,
+        fontWeight: 600,
+        fontSize: Math.round(size * 0.78),
+        letterSpacing: 0.5,
         textTransform: "uppercase",
+        color: PAPER,
         boxShadow: "0 12px 28px rgba(40,20,10,0.3)",
         opacity: o,
-        transform: `scale(${0.3 + s * 0.7}) rotate(${tilt}deg)`,
+        transform: `scale(${0.3 + s * 0.7}) rotate(${tilt * 0.4}deg)`,
       }}
     >
       {text}

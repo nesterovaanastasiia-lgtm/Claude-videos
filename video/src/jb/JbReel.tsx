@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, Easing } from "remotion";
 import pages from "../../jb-captions.json";
 import { DirectCta, FunnelCard, KcalCounter, MemoryCard, MonthsTitle, SheetCard, StagesCard } from "./Cards";
-import { ACCENT, GREEN, MUTED, Pill, RED, S, SANS, Sticker, TopTitle } from "./ui";
+import { ACCENT, GREEN, Pill, RED, S, SANS, Sticker, TopTitle, WOOD } from "./ui";
 
 export const JB_DURATION = 2508; // 83.6 s at 30 fps
 
@@ -62,9 +62,9 @@ const Word: React.FC<{ text: string }> = ({ text }) => {
       <span
         style={{
           fontFamily: SANS,
-          fontWeight: 500,
+          fontWeight: 600,
           fontSize: 46,
-          color: "#FFFFFF",
+          color: "#F2EBDD",
           letterSpacing: 0.3,
           textShadow: "0 0 2px rgba(20,14,10,0.9), 0 2px 8px rgba(20,14,10,0.75), 0 6px 26px rgba(20,14,10,0.5)",
         }}
@@ -153,11 +153,11 @@ const beats: Beat[] = [
           dur={d}
           freeAt={rel(47.36)}
           hls={[
-            { col: 1, color: ACCENT, from: rel(53.0), to: rel(54.4), label: "всі подачі" },
-            { col: 2, color: ACCENT, from: rel(54.4), to: rel(56.2), label: "відгуки" },
-            { rows: [1, 3], color: MUTED, from: rel(57.7), to: rel(60.1), label: "без відгуку" },
+            { col: 1, color: WOOD, from: rel(53.0), to: rel(54.4), label: "всі подачі" },
+            { col: 2, color: WOOD, from: rel(54.4), to: rel(56.2), label: "відгуки" },
+            { rows: [1, 3], color: "#9C8A73", from: rel(57.7), to: rel(60.1), label: "без відгуку" },
             { rows: [2, 5], col: 4, color: RED, from: rel(60.6), to: rel(63.0), label: "відмови і причини" },
-            { col: 3, rows: [0, 2, 4, 5], color: "#5B6FD8", from: rel(63.0), to: rel(66.0), label: "співбесіди" },
+            { col: 3, rows: [0, 2, 4, 5], color: "#4F6B57", from: rel(63.0), to: rel(66.0), label: "співбесіди" },
             { rows: [0, 4], col: 4, color: GREEN, from: rel(66.0), to: rel(71.9), label: "офери та умови" },
           ]}
         />

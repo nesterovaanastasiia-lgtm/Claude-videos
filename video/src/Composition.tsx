@@ -8,10 +8,19 @@ import { AR_DURATION } from "./aristotle/ui";
 import { NvidiaReel } from "./nvidia/NvidiaReel";
 import { NVIDIA_DURATION } from "./nvidia/theme";
 import { TRADES_DURATION, TradesReel } from "./trades/TradesReel";
+import { JB_DURATION, JbReel } from "./jb/JbReel";
 
 export const MyComposition = () => {
   return (
     <>
+      <Composition
+        id="JbReel"
+        component={JbReel}
+        durationInFrames={JB_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="Reel"
         component={Reel}

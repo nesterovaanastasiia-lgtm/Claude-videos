@@ -5,7 +5,7 @@ import caps2 from "../../gi2-captions.json";
 import { ACCENT, GOLD, GREEN, INK, Pill, RED, SANS, SCRIPT, WOOD } from "../jb/ui";
 import { ListCard } from "../bk/Books";
 import { Beat, Beats, Camera, Captions, Finish, PillStack, T } from "./common";
-import { CalcCard, CalendarCard, CallGrid, CommentCta, MsgCard, NextCard, SayCard, ShotCard } from "./Parts";
+import { CalcCard, CalendarCard, CallGrid, CommentCta, MsgCard, QuoteCard, SayCard, ShotCard } from "./Parts";
 
 export const GI1_DURATION = 2112; // 70.4 s
 export const GI2_DURATION = 2528; // 84.27 s
@@ -17,7 +17,6 @@ const shots1: [number, number][] = [
   [64.36, 1.03], [67.1, 1.1],
 ];
 
-const P1 = { x: 330, y: 255, w: 780, h: 380 };
 const P2 = { x: 330, y: 355, w: 780, h: 270 };
 
 const beats1: Beat[] = [
@@ -26,7 +25,7 @@ const beats1: Beat[] = [
     name: "скрін 1",
     from: 0.8,
     to: 8.6,
-    render: (d, rel) => <ShotCard dur={d} img="workua1.png" crop={P1} marks={[{ x: 346, y: 340, w: 720, h: 82, at: rel(1.84) }]} />,
+    render: (d, rel) => <QuoteCard dur={d} hlAt={rel(3.04)} />,
   },
   T(5.04, 8.6, ["невеликий проєкт,"], "цікава ніша", 7.92, { color: GREEN, ss: 110 }),
   T(8.76, 14.8, ["роботодавець хоче"], "зустрітись у суботу", 11.84, { ss: 96 }),
@@ -101,8 +100,6 @@ const beats1: Beat[] = [
       </PillStack>
     ),
   },
-  T(64.36, 70.4, ["продовження"], "завтра", 64.4, { color: GREEN, ss: 130 }),
-  { name: "частина 2", from: 64.5, to: 70.4, render: (d, rel) => <NextCard dur={d} aAt={rel(65.74)} bAt={rel(68.08)} /> },
 ];
 
 export const GiPart1: React.FC = () => (

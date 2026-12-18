@@ -355,3 +355,47 @@ export const CommentCta: React.FC<{ dur: number }> = ({ dur }) => {
     </div>
   );
 };
+
+/* ---------- a single big pull-quote from the article ---------- */
+export const QuoteCard: React.FC<{ dur: number; hlAt: number }> = ({ dur, hlAt }) => {
+  const frame = useCurrentFrame();
+  const words = ["Я", "пішла", "зі", "співбесіди", "через"];
+  const w = interpolate(frame - hlAt, [0, 12], [0, 100], clamp);
+  return (
+    <Card dur={dur} top={LOW} width={920} pad={40}>
+      <Head
+        right={
+          <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 24, color: "#0A84E0", letterSpacing: 0.5 }}>
+            WORK<span style={{ fontWeight: 600 }}>.ua</span>
+          </span>
+        }
+      >
+        реальна історія
+      </Head>
+      <div style={{ position: "relative" }}>
+        <div style={{ fontFamily: SCRIPT, fontWeight: 600, fontSize: 56, lineHeight: 1.3, color: INK, letterSpacing: -1 }}>
+          <span style={{ color: GOLD, fontWeight: 800, marginRight: 4 }}>«</span>
+          {words.map((t, i) => (
+            <span key={t} style={{ opacity: interpolate(frame - 6 - i * 3, [0, 5], [0, 1], clamp), marginRight: 16, display: "inline-block" }}>
+              {t}
+            </span>
+          ))}
+          <span
+            style={{
+              display: "inline-block",
+              padding: "0 12px",
+              borderRadius: 8,
+              color: w > 55 ? PAPER : INK,
+              backgroundImage: `linear-gradient(${ACCENT}, ${ACCENT})`,
+              backgroundRepeat: "no-repeat",
+              backgroundSize: `${w}% 100%`,
+              opacity: interpolate(frame - 21, [0, 5], [0, 1], clamp),
+            }}
+          >
+            5 хвилин»
+          </span>
+        </div>
+      </div>
+    </Card>
+  );
+};

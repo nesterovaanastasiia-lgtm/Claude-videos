@@ -2,8 +2,6 @@ import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { ACCENT, GOLD, GREEN, INK, PAPER, SANS, SCRIPT } from "../jb/ui";
 
-const covers = ["bock.jpg", "kahneman.png", "voss.jpg"];
-
 export const BkCover: React.FC = () => (
   <AbsoluteFill style={{ background: "#EFE7D8" }}>
     <AbsoluteFill style={{ top: 330 }}>
@@ -53,28 +51,5 @@ export const BkCover: React.FC = () => (
       <div style={{ marginTop: 18, height: 5, width: 200, borderRadius: 3, background: GOLD }} />
     </div>
 
-    <div style={{ position: "absolute", top: 1380, width: 1080, height: 420 }}>
-      {covers.map((c, i) => (
-        <div
-          key={c}
-          style={{
-            position: "absolute",
-            left: 540 + (i - 1) * 245 - 125,
-            top: Math.abs(i - 1) * 24,
-            width: 250,
-            height: 370,
-            padding: 12,
-            background: "#FFFFFF",
-            borderRadius: 18,
-            border: `2px solid ${GOLD}`,
-            boxShadow: "0 24px 50px rgba(20,18,12,0.45)",
-            transform: `rotate(${(i - 1) * 8}deg)`,
-            zIndex: i === 1 ? 2 : 1,
-          }}
-        >
-          <Img src={staticFile(`bk/${c}`)} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
-        </div>
-      ))}
-    </div>
   </AbsoluteFill>
 );

@@ -3,12 +3,12 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import { ACCENT, GOLD, INK, SANS, SCRIPT } from "../jb/ui";
 
 export const BkCover: React.FC = () => (
-  <AbsoluteFill style={{ background: "#ECE9E2" }}>
+  <AbsoluteFill style={{ background: "#F3F4F3" }}>
     <AbsoluteFill style={{ top: 330 }}>
       <Img src={staticFile("bk/cover-frame.png")} style={{ width: 1080, height: 1920, objectFit: "cover" }} />
     </AbsoluteFill>
     {/* blend the shifted photo into an ivory sky */}
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, #ECE9E2 0%, #ECE9E2 17%, rgba(236,233,226,0.85) 24%, rgba(236,233,226,0) 36%)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, #F3F4F3 0%, #F3F4F3 17%, rgba(243,244,243,0.85) 24%, rgba(243,244,243,0) 36%)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 72%, rgba(24,18,12,0.35) 100%)" }} />
 
     <div style={{ position: "absolute", top: 300, width: 1080, display: "flex", flexDirection: "column", alignItems: "center" }}>
@@ -26,7 +26,7 @@ export const BkCover: React.FC = () => (
           lineHeight: 1,
           color: ACCENT,
           letterSpacing: -3,
-          textShadow: "0 0 24px rgba(236,233,226,0.9)",
+          textShadow: "0 0 24px rgba(243,244,243,0.9)",
         }}
       >
         Чому?

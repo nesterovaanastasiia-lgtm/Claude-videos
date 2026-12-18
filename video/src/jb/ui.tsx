@@ -17,14 +17,14 @@ for (const [family, file] of [
   loadFont({ family, url: staticFile(`jb-fonts/${file}`), weight: "100 900" });
 }
 
-export const INK = "#24302A"; // deep green-black
-export const MUTED = "#8A6A50"; // wood
-export const WOOD = "#7A5238";
+export const INK = "#1E2321"; // deep green-black
+export const MUTED = "#5A4636"; // wood
+export const WOOD = "#4A3426";
 export const ACCENT = "#6E1F26"; // burgundy
 export const RED = "#7A1F27";
 export const GREEN = "#2F4A36";
-export const GOLD = "#C9A46A";
-export const PAPER = "#F2EBDD"; // ivory
+export const GOLD = "#4A3426";
+export const PAPER = "#F7F7F5"; // ivory
 
 /** Pop in with a soft spring, fade out over the last frames of the sequence. */
 export const usePop = (dur: number, delay = 0, out = 8) => {
@@ -40,8 +40,8 @@ export const usePop = (dur: number, delay = 0, out = 8) => {
 };
 
 export const shadowText =
-  "0 0 10px rgba(242,235,221,0.95), 0 0 28px rgba(242,235,221,0.8)";
-export const scriptShadow = "0 0 12px rgba(242,235,221,0.95), 0 0 30px rgba(242,235,221,0.8)";
+  "0 0 10px rgba(255,255,255,0.95), 0 0 28px rgba(255,255,255,0.8)";
+export const scriptShadow = "0 0 12px rgba(255,255,255,0.95), 0 0 30px rgba(255,255,255,0.8)";
 
 /** Thin sans headline with an optional handwritten accent, set on the light wall above her head. */
 export const TopTitle: React.FC<{

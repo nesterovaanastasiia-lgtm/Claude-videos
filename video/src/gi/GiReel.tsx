@@ -260,11 +260,11 @@ export const GiPart2: React.FC = () => (
 
 /* ======================= covers ======================= */
 export const GiCover: React.FC<{ frame: string; kicker: string; lines: string[]; accent: string; shift?: number }> = ({ frame, kicker, lines, accent, shift = 330 }) => (
-  <AbsoluteFill style={{ background: "#ECE9E2" }}>
+  <AbsoluteFill style={{ background: "#F3F4F3" }}>
     <AbsoluteFill style={{ top: shift }}>
       <Img src={staticFile(`gi/${frame}`)} style={{ width: 1080, height: 1920, objectFit: "cover" }} />
     </AbsoluteFill>
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, #ECE9E2 0%, #ECE9E2 17%, rgba(236,233,226,0.85) 24%, rgba(236,233,226,0) 36%)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, #F3F4F3 0%, #F3F4F3 17%, rgba(243,244,243,0.85) 24%, rgba(243,244,243,0) 36%)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 72%, rgba(14,16,18,0.3) 100%)" }} />
     <div style={{ position: "absolute", top: 250, width: 1080, display: "flex", flexDirection: "column", alignItems: "center" }}>
       <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
@@ -277,7 +277,7 @@ export const GiCover: React.FC<{ frame: string; kicker: string; lines: string[];
           <div key={l}>{l}</div>
         ))}
       </div>
-      <div style={{ marginTop: 22, fontFamily: SCRIPT, fontWeight: 800, fontSize: 104, lineHeight: 1.05, color: ACCENT, letterSpacing: -3, textAlign: "center", textShadow: "0 0 24px rgba(236,233,226,0.9)" }}>
+      <div style={{ marginTop: 22, fontFamily: SCRIPT, fontWeight: 800, fontSize: 104, lineHeight: 1.05, color: ACCENT, letterSpacing: -3, textAlign: "center", textShadow: "0 0 24px rgba(243,244,243,0.9)" }}>
         {accent}
       </div>
       <div style={{ marginTop: 18, height: 5, width: 200, borderRadius: 3, background: GOLD }} />

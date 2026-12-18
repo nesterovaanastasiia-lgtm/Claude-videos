@@ -198,7 +198,7 @@ export const ListCard: React.FC<{
                 padding: "12px 18px",
                 margin: arrows ? 0 : "6px 0",
                 borderRadius: 18,
-                background: latest ? "rgba(201,164,106,0.18)" : "transparent",
+                background: latest ? "rgba(47,74,54,0.08)" : "transparent",
                 opacity: o,
                 transform: `translateX(${(1 - s) * 40}px)`,
               }}
@@ -377,7 +377,7 @@ export const ChatCard: React.FC<{ dur: number; a: number; no: number; b: number 
       <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 22, letterSpacing: 3, color: WOOD, textTransform: "uppercase", marginBottom: 6 }}>
         💬 розмова про зарплату
       </div>
-      <Bubble at={a} side="l" color="#E3D8C3" text={INK}>
+      <Bubble at={a} side="l" color="#E7E9E8" text={INK}>
         Це вище за наш бюджет
       </Bubble>
       <div
@@ -495,7 +495,7 @@ export const Stamp: React.FC<{ dur: number; text: string; at: number }> = ({ dur
           padding: "18px 46px",
           border: `5px solid ${RED}`,
           borderRadius: 18,
-          background: "rgba(242,235,221,0.92)",
+          background: "rgba(255,255,255,0.92)",
           fontFamily: SCRIPT,
           fontWeight: 800,
           fontSize: 76,

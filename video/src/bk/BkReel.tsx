@@ -66,7 +66,7 @@ const Camera: React.FC = () => {
 /* subtle warm light + edge darkening, the "expensive" finish */
 const Finish: React.FC = () => (
   <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse 90% 55% at 70% 8%, rgba(255,214,150,0.16), transparent 70%)", mixBlendMode: "screen" }} />
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 90% 55% at 70% 8%, rgba(235,240,255,0.0), transparent 70%)", mixBlendMode: "screen" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(20,16,10,0) 70%, rgba(20,16,10,0.28) 100%)" }} />
   </AbsoluteFill>
 );
@@ -81,7 +81,7 @@ const Word: React.FC<{ text: string }> = ({ text }) => {
           fontFamily: SANS,
           fontWeight: 700,
           fontSize: 48,
-          color: "#F2EBDD",
+          color: "#FFFFFF",
           letterSpacing: 0.3,
           textShadow: "0 0 2px rgba(20,14,10,0.9), 0 2px 8px rgba(20,14,10,0.75), 0 6px 26px rgba(20,14,10,0.5)",
         }}

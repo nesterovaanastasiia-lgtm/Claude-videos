@@ -52,7 +52,7 @@ export const ShotCard: React.FC<{ dur: number; img: string; crop: Rect; marks?: 
                   top: (m.y - crop.y) * k - 2,
                   width: (m.w * k + 8) * (w / 100),
                   height: m.h * k + 4,
-                  background: m.color ?? "rgba(201,164,106,0.55)",
+                  background: m.color ?? "rgba(110,140,120,0.35)",
                   mixBlendMode: "multiply",
                   borderRadius: 4,
                 }}
@@ -114,7 +114,7 @@ export const MsgCard: React.FC<{ dur: number; who: string; msgs: Msg[]; flag?: {
   const frame = useCurrentFrame();
   return (
     <Card dur={dur} top={LOW - 20} width={920} pad={26}>
-      <div style={{ display: "flex", alignItems: "center", gap: 16, paddingBottom: 14, borderBottom: `1.5px solid rgba(201,164,106,0.5)` }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 16, paddingBottom: 14, borderBottom: `1.5px solid rgba(30,35,33,0.12)` }}>
         <div style={{ width: 56, height: 56, borderRadius: 999, background: WOOD, color: PAPER, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: SCRIPT, fontWeight: 700, fontSize: 26 }}>
           Р
         </div>
@@ -135,7 +135,7 @@ export const MsgCard: React.FC<{ dur: number; who: string; msgs: Msg[]; flag?: {
                 borderRadius: 24,
                 borderBottomRightRadius: me ? 6 : 24,
                 borderBottomLeftRadius: me ? 24 : 6,
-                background: me ? GREEN : "#E3D8C3",
+                background: me ? GREEN : "#E7E9E8",
                 color: me ? PAPER : INK,
                 fontFamily: SANS,
                 fontWeight: 600,
@@ -206,8 +206,8 @@ export const CallGrid: React.FC<{ dur: number; countAt: number; ownerAt: number;
               }}
             >
               <svg width="58" height="66" viewBox="0 0 48 54">
-                <circle cx="24" cy="20" r="10" fill="rgba(242,235,221,0.85)" />
-                <path d="M4 54c2-12 10-18 20-18s18 6 20 18" fill="rgba(242,235,221,0.85)" />
+                <circle cx="24" cy="20" r="10" fill="rgba(255,255,255,0.85)" />
+                <path d="M4 54c2-12 10-18 20-18s18 6 20 18" fill="rgba(255,255,255,0.85)" />
               </svg>
             </div>
           );

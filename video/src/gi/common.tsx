@@ -39,7 +39,7 @@ const Word: React.FC<{ text: string }> = ({ text }) => {
           fontFamily: SANS,
           fontWeight: 700,
           fontSize: 48,
-          color: "#F2EBDD",
+          color: "#FFFFFF",
           letterSpacing: 0.3,
           textShadow: "0 0 2px rgba(20,14,10,0.9), 0 2px 8px rgba(20,14,10,0.75), 0 6px 26px rgba(20,14,10,0.5)",
         }}

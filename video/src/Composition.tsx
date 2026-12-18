@@ -1,4 +1,4 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { Reel } from "./Reel";
 import { COFFEE_DURATION, CoffeeReel } from "./coffee/CoffeeReel";
 import { BL_DURATION, BlReel } from "./bl/BlReel";
@@ -9,10 +9,14 @@ import { NvidiaReel } from "./nvidia/NvidiaReel";
 import { NVIDIA_DURATION } from "./nvidia/theme";
 import { TRADES_DURATION, TradesReel } from "./trades/TradesReel";
 import { JB_DURATION, JbReel } from "./jb/JbReel";
+import { BK_DURATION, BkReel } from "./bk/BkReel";
+import { BkCover } from "./bk/BkCover";
 
 export const MyComposition = () => {
   return (
     <>
+      <Composition id="BkReel" component={BkReel} durationInFrames={BK_DURATION} fps={30} width={1080} height={1920} />
+      <Still id="BkCover" component={BkCover} width={1080} height={1920} />
       <Composition
         id="JbReel"
         component={JbReel}

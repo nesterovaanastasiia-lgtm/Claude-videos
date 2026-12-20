@@ -25,7 +25,7 @@ const beats1: Beat[] = [
     name: "скрін 1",
     from: 0.8,
     to: 8.6,
-    render: (d, rel) => <QuoteCard dur={d} hlAt={rel(3.04)} />,
+    render: (d, rel) => <QuoteCard dur={d} hlAt={rel(1.84)} hl="нетипова" rest="співбесіда" />,
   },
   T(5.04, 8.6, ["невеликий проєкт,"], "цікава ніша", 7.92, { color: GREEN, ss: 110 }),
   T(8.76, 14.8, ["роботодавець хоче"], "зустрітись у суботу", 11.84, { ss: 96 }),

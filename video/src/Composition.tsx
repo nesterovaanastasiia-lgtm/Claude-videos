@@ -12,11 +12,13 @@ import { JB_DURATION, JbReel } from "./jb/JbReel";
 import { BK_DURATION, BkReel } from "./bk/BkReel";
 import { BkCover } from "./bk/BkCover";
 import { GI1_DURATION, GI2_DURATION, GiCover1, GiCover2, GiPart1, GiPart2 } from "./gi/GiReel";
+import { RL_DURATION, RlReel } from "./rl/RlReel";
 
 export const MyComposition = () => {
   return (
     <>
       <Composition id="BkReel" component={BkReel} durationInFrames={BK_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="RlReel" component={RlReel} durationInFrames={RL_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="GiPart1" component={GiPart1} durationInFrames={GI1_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="GiPart2" component={GiPart2} durationInFrames={GI2_DURATION} fps={30} width={1080} height={1920} />
       <Still id="GiCover1" component={GiCover1} width={1080} height={1920} />

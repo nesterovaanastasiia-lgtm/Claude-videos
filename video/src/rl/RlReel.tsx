@@ -10,20 +10,20 @@ import {
   useCurrentFrame,
 } from "remotion";
 import { ACCENT, FPS, S, SANS } from "../jb/ui";
-import caps from "../../rl-captions.json";
+import TL from "../../rl-timeline.json";
 
 /** Reel «резюме / гірлянда». Source is pre-cut and lightly exposure-levelled in public/rl-cut.mp4. */
-export const RL_DURATION = S(63.1);
+export const RL_DURATION = S(TL.dur);
 
-// Cut points inside rl-cut.mp4 (seconds) — every jump cut alternates the framing.
-const CUTS = [8.775, 13.395, 17.265, 20.225, 22.0, 24.37, 28.12, 29.165, 33.165, 35.225, 41.14, 47.905, 48.975];
-const ZOOMS = [1.0, 1.09, 1.0, 1.1, 1.02, 1.1, 1.0, 1.08, 1.0, 1.1, 1.0, 1.09, 1.0, 1.08];
+// Cut points inside rl-cut.mp4 (seconds) — every jump cut and some sentence starts alternate the framing.
+const CUTS: number[] = TL.cuts;
+const zoomAt = (i: number) => (i % 2 === 0 ? 1.0 : 1.09);
 
 const Camera: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / FPS;
   const i = CUTS.filter((c) => t >= c).length;
-  const z = ZOOMS[i];
+  const z = zoomAt(i);
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#000" }}>
       <OffthreadVideo
@@ -109,15 +109,7 @@ const KeyLine: React.FC<{ lines: string[]; dur: number; size?: number }> = ({ li
   );
 };
 
-const KEYS: [number, number, string[], number?][] = [
-  [0.0, 8.7, ["10 років досвіду,", "а звучить як *брехня*"], 92],
-  [17.3, 24.3, ["я почала себе", "*применшувати*"]],
-  [29.08, 33.15, ["наш фірмовий", "*комплекс меншовартості*"]],
-  [35.26, 41.1, ["заплутаність не впливає", "на *здатність світити*"]],
-  [41.16, 47.9, ["резюме, де є все.", "а *хто ти?*"]],
-  [47.94, 57.8, ["різноманітний досвід —", "це *норма*"]],
-  [57.88, 63.1, ["питання лише в тому,", "як це *пояснити*"]],
-];
+const KEYS = TL.keys as [number, number, string[], number?][];
 
 /** One-line captions, centred a little below the middle of the frame. */
 const Caption: React.FC<{ text: string; dur: number }> = ({ text, dur }) => {
@@ -157,30 +149,25 @@ const PAIR = (a: string, b: string): Photo[] => [
 ];
 const ONE = (a: string, w = 640, h = 430): Photo[] => [{ src: a, w, h, x: (1080 - w) / 2, y: 1370 }];
 
-const PHOTOS: [number, number, Photo[]][] = [
-  [8.76, 10.7, PAIR("crew_set", "crew_out")],
-  [
-    10.7,
-    12.08,
-    [
-      { src: "ad", w: 560, h: 314, x: 30, y: 1390, rot: -1.5 },
-      { src: "team", w: 470, h: 313, x: 570, y: 1420, rot: 1.5 },
-    ],
-  ],
-  [
-    12.08,
-    13.4,
-    [
-      { src: "lala_logo", w: 500, h: 250, x: 40, y: 1400, rot: -1.5, fit: "contain" },
-      { src: "lala_room", w: 500, h: 300, x: 540, y: 1420, rot: 1.5 },
-    ],
-  ],
-  [20.94, 24.3, ONE("caric", 400, 520)],
-  [26.34, 29.05, PAIR("crew_out", "lala_room2")],
-  [33.22, 35.2, ONE("g_tangle")],
-  [37.4, 41.1, ONE("g_glow")],
-  [54.56, 57.8, ONE("selfie", 600, 450)],
-];
+const layout = (kind: string, imgs: string[]): Photo[] => {
+  if (kind === "pair") return PAIR(imgs[0], imgs[1]);
+  if (kind === "ad")
+    return [
+      { src: imgs[0], w: 560, h: 314, x: 30, y: 1390, rot: -1.5 },
+      { src: imgs[1], w: 470, h: 313, x: 570, y: 1420, rot: 1.5 },
+    ];
+  if (kind === "lala")
+    return [
+      { src: imgs[0], w: 500, h: 250, x: 40, y: 1400, rot: -1.5, fit: "contain" },
+      { src: imgs[1], w: 500, h: 300, x: 540, y: 1420, rot: 1.5 },
+    ];
+  if (imgs[0] === "caric") return ONE("caric", 400, 520);
+  if (imgs[0] === "selfie") return ONE("selfie", 600, 450);
+  return ONE(imgs[0]);
+};
+const PHOTOS: [number, number, Photo[]][] = (TL.photos as [number, number, string, string[]][]).map(
+  ([a, b, kind, imgs]) => [a, b, layout(kind, imgs)],
+);
 
 const Photos: React.FC<{ items: Photo[]; dur: number }> = ({ items, dur }) => {
   const f = useCurrentFrame();
@@ -217,7 +204,6 @@ const Photos: React.FC<{ items: Photo[]; dur: number }> = ({ items, dur }) => {
 };
 
 export const RlReel: React.FC = () => {
-  const list = caps as [number, string][];
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <Camera />
@@ -231,8 +217,7 @@ export const RlReel: React.FC = () => {
           <KeyLine lines={lines} dur={S(b - a)} size={size} />
         </Sequence>
       ))}
-      {list.map(([t, text], k) => {
-        const end = k + 1 < list.length ? list[k + 1][0] : 63.1;
+      {(TL.caps as [number, number, string][]).map(([t, end, text], k) => {
         const d = Math.max(1, S(end) - S(t));
         return (
           <Sequence key={`c${k}`} from={S(t)} durationInFrames={d}>

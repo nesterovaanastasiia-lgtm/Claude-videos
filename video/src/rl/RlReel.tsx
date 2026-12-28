@@ -9,7 +9,9 @@ import {
   staticFile,
   useCurrentFrame,
 } from "remotion";
-import { ACCENT, FPS, S, SANS } from "../jb/ui";
+import { FPS, S, SANS } from "../jb/ui";
+
+const CLOTH = "#1D5A3F"; // billiard-cloth / green velvet
 import TL from "../../rl-timeline.json";
 
 /** Reel «резюме / гірлянда». Source is pre-cut and lightly exposure-levelled in public/rl-cut.mp4. */
@@ -17,18 +19,22 @@ export const RL_DURATION = S(TL.dur);
 
 // Cut points inside rl-cut.mp4 (seconds) — every jump cut and some sentence starts alternate the framing.
 const CUTS: number[] = TL.cuts;
-const zoomAt = (i: number) => (i % 2 === 0 ? 1.0 : 1.09);
 
 const Camera: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / FPS;
   const i = CUTS.filter((c) => t >= c).length;
-  const z = zoomAt(i);
+  const start = i === 0 ? 0 : CUTS[i - 1];
+  const end = i < CUTS.length ? CUTS[i] : TL.dur;
+  const p = Math.min(1, Math.max(0, (t - start) / Math.max(0.5, end - start)));
+  const ease = p * p * (3 - 2 * p);
+  // alternate: slow push-in on even shots, slow pull-out on odd shots (≈6–8 % over the shot)
+  const z = i % 2 === 0 ? 1.0 + 0.07 * ease : 1.1 - 0.07 * ease;
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#000" }}>
       <OffthreadVideo
         src={staticFile("rl-cut.mp4")}
-        style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z})`, transformOrigin: "50% 48%" }}
+        style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z})`, transformOrigin: "50% 42%" }}
       />
     </AbsoluteFill>
   );
@@ -44,7 +50,7 @@ const Rich: React.FC<{ text: string; pad?: number }> = ({ text, pad = 10 }) => {
           <span
             key={k}
             style={{
-              backgroundColor: ACCENT,
+              backgroundColor: CLOTH,
               padding: `0 ${pad}px`,
               borderRadius: 6,
               boxDecorationBreak: "clone",
@@ -121,7 +127,7 @@ const Caption: React.FC<{ text: string; dur: number }> = ({ text, dur }) => {
       <div
         style={{
           position: "absolute",
-          top: 1190,
+          top: 1440,
           maxWidth: 1000,
           whiteSpace: "nowrap",
           fontFamily: SANS,
@@ -144,25 +150,25 @@ const Caption: React.FC<{ text: string; dur: number }> = ({ text, dur }) => {
 
 type Photo = { src: string; w: number; h: number; x: number; y: number; rot?: number; fit?: "cover" | "contain" };
 const PAIR = (a: string, b: string): Photo[] => [
-  { src: a, w: 500, h: 375, x: 40, y: 1360, rot: -1.5 },
-  { src: b, w: 500, h: 375, x: 540, y: 1400, rot: 1.5 },
+  { src: a, w: 330, h: 248, x: 200, y: 1550, rot: -1.5 },
+  { src: b, w: 330, h: 248, x: 550, y: 1565, rot: 1.5 },
 ];
-const ONE = (a: string, w = 640, h = 430): Photo[] => [{ src: a, w, h, x: (1080 - w) / 2, y: 1370 }];
+const ONE = (a: string, w = 400, h = 266): Photo[] => [{ src: a, w, h, x: (1080 - w) / 2, y: 1555 }];
 
 const layout = (kind: string, imgs: string[]): Photo[] => {
   if (kind === "pair") return PAIR(imgs[0], imgs[1]);
   if (kind === "ad")
     return [
-      { src: imgs[0], w: 560, h: 314, x: 30, y: 1390, rot: -1.5 },
-      { src: imgs[1], w: 470, h: 313, x: 570, y: 1420, rot: 1.5 },
+      { src: imgs[0], w: 400, h: 224, x: 150, y: 1560, rot: -1.5 },
+      { src: imgs[1], w: 330, h: 220, x: 570, y: 1570, rot: 1.5 },
     ];
   if (kind === "lala")
     return [
-      { src: imgs[0], w: 500, h: 250, x: 40, y: 1400, rot: -1.5, fit: "contain" },
-      { src: imgs[1], w: 500, h: 300, x: 540, y: 1420, rot: 1.5 },
+      { src: imgs[0], w: 340, h: 170, x: 190, y: 1570, rot: -1.5, fit: "contain" },
+      { src: imgs[1], w: 340, h: 204, x: 550, y: 1565, rot: 1.5 },
     ];
-  if (imgs[0] === "caric") return ONE("caric", 400, 520);
-  if (imgs[0] === "selfie") return ONE("selfie", 600, 450);
+  if (imgs[0] === "caric") return ONE("caric", 230, 300);
+  if (imgs[0] === "selfie") return ONE("selfie", 380, 285);
   return ONE(imgs[0]);
 };
 const PHOTOS: [number, number, Photo[]][] = (TL.photos as [number, number, string, string[]][]).map(

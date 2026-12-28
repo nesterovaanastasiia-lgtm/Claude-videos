@@ -3,7 +3,7 @@ import json, sys, subprocess
 SRC = 'incoming/rl/src.MOV'
 # kept source ranges; every boundary sits in a measured silence (< -40 dB)
 KEEP = [(0.00, 24.90), (30.12, 33.14), (48.85, 50.55), (50.85, 53.24),
-        (54.84, 60.90), (61.24, 76.14), (78.94, 100.18), (100.50, 126.00)]
+        (54.84, 60.90), (61.24, 76.14), (79.25, 100.18), (100.50, 126.00)]
 def m(t):
     """source time -> edited time (times inside a removed gap snap to the next kept start)"""
     acc = 0.0

@@ -25,3 +25,5 @@ public/gi-vid*.mp4
 public/rl-cut.mp4
 public/card-cut.mp4
 public/hl-src.mp4
+public/arc-cut.mov
+scripts/__pycache__/

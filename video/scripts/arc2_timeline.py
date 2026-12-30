@@ -1,6 +1,13 @@
 """Builds arc-timeline.json: subtitles (source words remapped onto the cut), key lines, photos, cycle graphic."""
 import json, re
-from arc2_build import KEEP, W
+from arc2_build import KEEP, W, SCR
+import subprocess as _sp
+_files = [l.split("'")[1] for l in open(SCR + 'segs/list2.txt')]
+assert len(_files) == len(KEEP)
+# real piece lengths in the concatenated cut (frame rounding drifts up to ~0.5 s otherwise)
+REAL = [float(_sp.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=duration', '-of', 'csv=p=0', f],
+                      capture_output=True, text=True).stdout) for f in _files]
+KEEP = [(s, e, round(r - (e - s), 4), b) for (s, e, h, b), r in zip(KEEP, REAL)]   # fold the rounding into the hold
 
 def ms(t):  # all cut times of a source time (some source ranges are used twice: teaser + body)
     acc, out = 0.0, []

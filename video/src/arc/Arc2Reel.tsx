@@ -78,32 +78,34 @@ const KeyLine: React.FC<{ lines: string[]; dur: number; reveal?: boolean }> = ({
   const single = lines.length === 1;
   const rule = interpolate(f, [4, 22], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
-    <AbsoluteFill style={{ alignItems: "center" }}>
+    <AbsoluteFill>
       <div
         style={{
           position: "absolute",
-          top: reveal ? 92 : single ? 112 : 88,
-          width: 1000,
-          textAlign: "center",
+          top: 350,
+          left: 712,
+          width: 340,
+          textAlign: "left",
           fontFamily: FONT,
           color: "#fff",
           textShadow: SHADOW,
           opacity: o,
           transform: `translateY(${(1 - s) * 14}px) scale(${reveal ? 0.92 + 0.08 * s : 1})`,
-          letterSpacing: "-0.025em",
-          lineHeight: 1.04,
+          transformOrigin: "left top",
+          letterSpacing: "-0.02em",
+          lineHeight: 1.06,
         }}
       >
         {lines.map((l, k) => {
           const accent = l.includes("*");
-          const size = reveal ? 88 : single ? 58 : accent ? 54 : 42;
+          const size = reveal ? 62 : single ? 46 : accent ? 44 : 34;
           return (
-            <div key={k} style={{ whiteSpace: "nowrap", fontWeight: reveal ? 800 : accent ? 600 : 400, fontStyle: reveal ? "italic" : "normal", letterSpacing: reveal ? "0.02em" : undefined, fontSize: size }}>
-              <Rich text={l} />
+            <div key={k} style={{ fontWeight: reveal ? 800 : accent ? 600 : 400, fontStyle: reveal ? "italic" : "normal", letterSpacing: reveal ? "0.02em" : undefined, fontSize: size, marginTop: k ? 4 : 0 }}>
+              <Rich text={l} accentScale={1.0} />
             </div>
           );
         })}
-        <div style={{ height: 2, width: 120 * rule, background: "rgba(255,255,255,0.85)", margin: "8px auto 0" }} />
+        <div style={{ height: 2, width: 90 * rule, background: "rgba(255,255,255,0.85)", marginTop: 10 }} />
       </div>
     </AbsoluteFill>
   );
@@ -225,7 +227,7 @@ const Cycle: React.FC<{ dur: number; active: number; from: number }> = ({ dur, a
 export const Arc2Reel: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#000" }}>
     <Camera />
-    <TopShade />
+    
     {(TL.photos as [number, number, string[]][]).map(([a, b, files], k) => (
       <Sequence key={`p${k}`} from={S(a)} durationInFrames={S(b - a)}>
         <Photos files={files} dur={S(b - a)} idx={k} />

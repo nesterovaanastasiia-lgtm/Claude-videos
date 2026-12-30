@@ -2,21 +2,20 @@
 import json, re
 S = '/tmp/claude-0/s/818142721918/scratchpad/new/'
 TEST = 30.0
+# v2: one continuous take (she stays in frame during the test). Times in source seconds.
+# card: appears at «Перед тобою…», cells open when the timer starts, close at 0, card leaves after «Стоп!».
 V = {
-    # intro+rules (ends after «Готові? Поїхали»), outro (from «Стоп!» to the end); cut points measured in silence
-    'A': {'json': 'A.json', 'intro': (0.20, 36.45), 'outro': (65.95, 72.95)},
-    'B': {'json': 'B.json', 'intro': (0.00, 20.45), 'outro': (51.20, 82.47)},
+    'A': {'json': 'A.json', 'src': (0.20, 72.95), 'card': 23.95, 'timer': 36.10, 'out': 66.90},
+    'B': {'json': 'B.json', 'src': (0.00, 82.47), 'card': 11.40, 'timer': 20.45, 'out': 52.00},
 }
 FIX = {'Впорешся?': 'Впораєшся?', 'вмання': 'навмання,', 'рандомом.': 'рандомом.'}
 out = {}
 for k, v in V.items():
     W = json.load(open(S + v['json']))
-    a0, a1 = v['intro']; b0, b1 = v['outro']
-    L1 = a1 - a0
+    a0, b1 = v['src']
+    L1 = 10 ** 6
     def m(t):
-        if a0 - 0.05 <= t <= a1: return max(0.0, t - a0)
-        if b0 - 0.05 <= t <= b1: return L1 + TEST + max(0.0, t - b0)
-        return None
+        return max(0.0, t - a0) if a0 - 0.05 <= t <= b1 else None
     toks = []
     for i, x in enumerate(W):
         w = x['w'].strip()
@@ -39,13 +38,14 @@ for k, v in V.items():
         if re.search(r'[.?!]$', t['w']): flush()
     flush()
     for i, c in enumerate(caps):
-        dur0 = L1 + TEST + (b1 - b0)
+        dur0 = b1 - a0
         nxt = caps[i + 1][0] if i + 1 < len(caps) else min(dur0, c[1] + 0.4)
         same_part = (c[0] < L1) == (nxt < L1)
         c[1] = round(min(nxt, c[1] + 0.35) if same_part else min(c[1] + 0.25, L1), 3)
         c[2] = c[2].rstrip(',')
-    dur = round(L1 + TEST + (b1 - b0), 3)
-    out[k] = {'intro': [a0, a1], 'outro': [b0, b1], 'testStart': round(L1, 3), 'test': TEST, 'dur': dur, 'caps': caps}
-    print(k, 'dur', dur, 'test at', round(L1, 2), len(caps), 'caps')
+    dur = round(b1 - a0, 3)
+    out[k] = {'src': [a0, b1], 'card': round(v['card'] - a0, 3), 'testStart': round(v['timer'] - a0, 3), 'test': TEST,
+              'out': round(v['out'] - a0, 3), 'dur': dur, 'caps': caps}
+    print(k, 'dur', dur, 'card', out[k]['card'], 'timer', out[k]['testStart'], 'out', out[k]['out'], len(caps), 'caps')
     for c in caps: print('  ', c)
 json.dump(out, open('rils-timeline.json', 'w'), ensure_ascii=False, indent=1)

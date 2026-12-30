@@ -11,13 +11,10 @@ RAMP = 0.35
 S = '/tmp/claude-0/s/818142721918/scratchpad/new/'
 def run(c): subprocess.run(c, check=True)
 for v in sys.argv[1:] or ['A', 'B']:
-    d = TL[v]; a0, a1 = d['intro']; b0, b1 = d['outro']; T = d['testStart']; TE = T + d['test']; D = d['dur']
+    d = TL[v]; a0, b1 = d['src']; T = d['testStart']; TE = T + d['test']; D = d['dur']
     # voice
     run(['ffmpeg', '-v', 'error', '-y', '-i', SRC[v], '-filter_complex',
-         f"[0:a]atrim={a0}:{a1},asetpts=N/SR/TB,aresample=48000[i];"
-         f"anullsrc=r=48000:cl=stereo,atrim=0:{d['test']}[z];"
-         f"[0:a]atrim={b0}:{b1},asetpts=N/SR/TB,aresample=48000[o];"
-         f"[i][z][o]concat=n=3:v=0:a=1,aformat=channel_layouts=stereo,"
+         f"[0:a]atrim={a0}:{b1},asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,"
          f"loudnorm=I=-16:TP=-1.5:LRA=11[vo]", '-map', '[vo]', '-ar', '48000', '-c:a', 'pcm_s16le', S + f'voice{v}.wav'])
     off = DROP - T
     g = (f"if(lt(t,{T-RAMP}),{UNDER},if(lt(t,{T}),{UNDER}+({LOUD}-{UNDER})*(t-{T-RAMP})/{RAMP},"

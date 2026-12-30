@@ -16,6 +16,7 @@ import { RL_DURATION, RlReel } from "./rl/RlReel";
 import { CARD_DURATION, CardReel } from "./card/CardReel";
 import { HL_DURATION, HlReel } from "./hl/HlReel";
 import { ARC_DURATION, ArcReel } from "./arc/ArcReel";
+import { ARC2_DURATION, Arc2Reel } from "./arc/Arc2Reel";
 import { RilsReel, rilsDuration } from "./rils/RilsReel";
 
 export const MyComposition = () => {
@@ -25,6 +26,7 @@ export const MyComposition = () => {
       <Composition id="CardReel" component={CardReel} durationInFrames={CARD_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="HlReel" component={HlReel} durationInFrames={HL_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="ArcReel" component={ArcReel} durationInFrames={ARC_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="Arc2Reel" component={Arc2Reel} durationInFrames={ARC2_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="RilsA" component={RilsReel} defaultProps={{ v: "A" as const }} durationInFrames={rilsDuration("A")} fps={30} width={1080} height={1920} />
       <Composition id="RilsB" component={RilsReel} defaultProps={{ v: "B" as const }} durationInFrames={rilsDuration("B")} fps={30} width={1080} height={1920} />
       <Composition id="RlReel" component={RlReel} durationInFrames={RL_DURATION} fps={30} width={1080} height={1920} />

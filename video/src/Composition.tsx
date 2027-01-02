@@ -17,6 +17,7 @@ import { CARD_DURATION, CardReel } from "./card/CardReel";
 import { HL_DURATION, HlReel } from "./hl/HlReel";
 import { ARC_DURATION, ArcReel } from "./arc/ArcReel";
 import { ARC2_DURATION, Arc2Reel } from "./arc/Arc2Reel";
+import { PATSY_DURATION, PatsyReel } from "./patsy/PatsyReel";
 import { TT_DURATION, TtReel } from "./tt/TtReel";
 import { RilsReel, rilsDuration } from "./rils/RilsReel";
 
@@ -105,6 +106,7 @@ export const MyComposition = () => {
         height={1920}
       />
           <Composition id="TtReel" component={TtReel} durationInFrames={TT_DURATION} fps={30} width={1080} height={1920} />
+          <Composition id="PatsyReel" component={PatsyReel} durationInFrames={PATSY_DURATION} fps={30} width={1080} height={1920} />
     </>
   );
 };

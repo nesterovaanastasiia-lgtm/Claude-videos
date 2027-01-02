@@ -155,7 +155,7 @@ const CaseCard: React.FC<{ dur: number; x: number; y: number; w: number; title: 
         </div>
       </div>
       {stamp && f >= S(stampAt) ? (
-        <div style={{ position: "absolute", right: 30, bottom: -26, border: `5px solid ${RED}`, color: RED, fontFamily: F_MONO, fontWeight: 700, fontSize: size * 1.15, padding: "4px 14px", transform: `rotate(-12deg) scale(${1.6 - 0.6 * st})`, opacity: Math.min(1, st * 1.2) * 0.9, background: "rgba(243,238,226,0.35)" }}>{stamp}</div>
+        <div style={{ position: "absolute", right: 30, bottom: -26, border: `5px solid ${RED}`, color: RED, fontFamily: F_MONO, fontWeight: 700, fontSize: size * 1.15, padding: "4px 14px", transform: `rotate(-12deg) scale(${1.6 - 0.6 * st})`, opacity: Math.min(1, st * 1.2), background: "#fff", boxShadow: "0 6px 16px rgba(0,0,0,0.3)" }}>{stamp}</div>
       ) : null}
     </div>
   );
@@ -165,7 +165,7 @@ const CaseCard: React.FC<{ dur: number; x: number; y: number; w: number; title: 
 const Stamp: React.FC<{ text: string; dur: number; x: number; y: number; size?: number; rot?: number }> = ({ text, dur, x, y, size = 54, rot = -10 }) => {
   const { s, o } = usePop(dur);
   return (
-    <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${1.7 - 0.7 * s})`, opacity: o * Math.min(1, s * 1.3), border: `6px solid ${RED}`, color: RED, fontFamily: F_MONO, fontWeight: 700, fontSize: size, padding: "6px 20px", letterSpacing: "0.05em", whiteSpace: "nowrap", background: "rgba(243,238,226,0.25)" }}>{text}</div>
+    <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${1.7 - 0.7 * s})`, opacity: o * Math.min(1, s * 1.3), border: `6px solid ${RED}`, color: RED, fontFamily: F_MONO, fontWeight: 700, fontSize: size, padding: "6px 20px", letterSpacing: "0.05em", whiteSpace: "nowrap", background: "#fff", boxShadow: "0 6px 16px rgba(0,0,0,0.3)" }}>{text}</div>
   );
 };
 
@@ -265,8 +265,8 @@ const ITEMS: Item[] = [
   L(64.2, 70.3, "з тією самою старанністю, як мама — до конкурсів", { size: 32 }),
   // 70.3–79.8 NO STAGE
   L(70.3, 75.3, "цінна, бо гарна на сцені", { size: 40 }),
-  [74.3, 79.8, <Stamp text="БЕЗ СЦЕНИ" dur={S(5.5)} x={845} y={1430} size={44} rot={10} />],
   P(70.3, 79.8, "patsy_baby", 390, 1110, 360, 420, { rot: -3, caption: "кухня · діти · дім" }),
+  [74.3, 79.8, <Stamp text="БЕЗ СЦЕНИ" dur={S(5.5)} x={590} y={1470} size={46} rot={-8} />],
   L(75.3, 79.8, "кухня · справи · двоє дітей", { size: 38 }),
   // 79.8–89.5 DAUGHTER ON STAGE
   L(79.8, 83.7, "донька — на тій самій сцені", { size: 38 }),
@@ -289,11 +289,11 @@ const ITEMS: Item[] = [
   L(104.1, 106.7, "робила єдине, чого її навчили", { size: 36 }),
   // 106.7–117.9 LIVING SOMEONE ELSE'S LIFE
   L(106.7, 111.0, "не проживаєш своє — проживаєш чуже", { size: 34, red: "чуже" }),
-  P(106.7, 117.9, "patsy_netflix", 540, 1100, 380, 470, { rot: 2, pos: "50% 30%" }),
+  P(106.7, 115.3, "patsy_netflix", 540, 1100, 380, 470, { rot: 2, pos: "50% 30%" }),
   L(111.0, 115.3, "ведеш до цього свою дитину", { size: 38 }),
   [115.3, 117.9, <Quote text="«Я більше не виступаю. Виступатимеш ти»" dur={S(2.6)} y={1130} rot={1.5} />],
   // 117.9– EXPERT PART (no archive, only labels and cards)
-  L(117.9, 120.8, "як кар'єрна консультантка", { size: 40 }),
+  L(117.9, 120.8, "як кар'єрна порадниця", { size: 40 }),
   L(120.8, 124.3, "професія, яку не обирав", { size: 40, red: "не обирав" }),
   L(124.3, 128.9, "чия це була ідея?", { size: 46 }),
   [126.4, 133.5, <CaseCard dur={S(7.1)} x={160} y={1100} w={760} title="СПРАВА: ЧУЖИЙ ВИБІР" rows={[["ідея", "мами або тата"], ["мотив", "«престижно»"], ["або", "самі колись хотіли"]]} stamp="НЕ МІЙ ВИБІР" stampAt={4.6} rot={1} size={30} />],

@@ -75,47 +75,6 @@ const Card: React.FC<{ dur: number; x?: number; y: number; w: number; rot?: numb
   );
 };
 
-/** Chat with «мама»: her messages on the right (green), mum on the left, typing dots. Times absolute (edited timeline). */
-type Msg = [number, "l" | "r", string];
-const Chat: React.FC<{ base: number; msgs: Msg[]; dur: number; y: number; typing?: [number, number] }> = ({ base, msgs, dur, y, typing }) => {
-  const f = useCurrentFrame();
-  const o = interpolate(f, [dur - 4, dur], [1, 0], clamp);
-  const appear = spring({ frame: f, fps: FPS, config: { damping: 14, stiffness: 200 } });
-  const now = base + f / FPS;
-  // keep only the last 4 bubbles so the card never grows past the safe zone
-  const shown = msgs.filter(([t]) => t <= now).slice(-4);
-  const isTyping = typing && now >= typing[0] && now < typing[1];
-  return (
-    <div style={{ position: "absolute", left: 540 - 340, top: y, width: 680, borderRadius: 28, background: "#fff", boxShadow: CARD_SHADOW, overflow: "hidden", opacity: o, transform: `scale(${0.85 + 0.15 * appear})` }}>
-      <div style={{ height: 76, background: "#F4F4F4", display: "flex", alignItems: "center", padding: "0 22px", gap: 16 }}>
-        <div style={{ width: 52, height: 52, borderRadius: 26, background: "linear-gradient(135deg,#FFB86B,#FF5E8A)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: F_BOLD, fontWeight: 800, fontSize: 28, color: "#fff" }}>М</div>
-        <div>
-          <div style={{ fontFamily: F_BOLD, fontWeight: 800, fontSize: 30, color: "#222", lineHeight: 1.1 }}>мама</div>
-          <div style={{ fontFamily: F_BOLD, fontWeight: 600, fontSize: 20, color: isTyping ? GREEN : "#999" }}>{isTyping ? "друкує…" : "в мережі"}</div>
-        </div>
-      </div>
-      <div style={{ padding: "12px 22px 20px", display: "flex", flexDirection: "column", gap: 10 }}>
-        {shown.map(([t, side, text]) => {
-          const lf = f - S(t - base);
-          const p = spring({ frame: lf, fps: FPS, config: { damping: 13, stiffness: 240 } });
-          return (
-            <div key={t} style={{ alignSelf: side === "l" ? "flex-start" : "flex-end", maxWidth: 500, transform: `scale(${p})`, transformOrigin: side === "l" ? "left bottom" : "right bottom" }}>
-              <div style={{ background: side === "l" ? "#EDEDED" : "#CDE6B6", borderRadius: 22, padding: "13px 22px", fontFamily: "MmInter", fontWeight: 600, fontSize: 31, color: "#1a1a1a", lineHeight: 1.18 }}>{text}</div>
-            </div>
-          );
-        })}
-        {isTyping ? (
-          <div style={{ alignSelf: "flex-start", background: "#EDEDED", borderRadius: 22, padding: "18px 24px", display: "flex", gap: 8 }}>
-            {[0, 1, 2].map((i) => (
-              <div key={i} style={{ width: 14, height: 14, borderRadius: 7, background: "#8a8a8a", opacity: 0.35 + 0.65 * Math.abs(Math.sin((f / 6 + i) * 1.2)) }} />
-            ))}
-          </div>
-        ) : null}
-      </div>
-    </div>
-  );
-};
-
 /** Two bars: «бажання» stays at zero, «втома» fills to 100%. */
 const Bars: React.FC<{ dur: number }> = ({ dur }) => {
   const f = useCurrentFrame();
@@ -255,26 +214,18 @@ const ITEMS: Item[] = [
   T(0.0, 2.6, "хочеш, щоб задумка|~100% не відбулася?", 70),
   T(2.6, 5.0, "достатньо|розповісти мамі", 72),
   M(2.7, 5.0, "monkey", 300, 330, { y: 1450, rot: -2 }),
-  // THE CALL
-  X(5.0, 25.9, (dur, base) => (
-    <Chat
-      base={base}
-      dur={dur}
-      y={1250}
-      typing={[O(12.1), O(14.5)]}
-      msgs={[
-        [O(5.1), "r", "мам, я хочу звільнитися"],
-        [O(7.2), "r", "хочу змінити кар'єру"],
-        [O(9.3), "r", "стати вчителькою"],
-        [O(14.5), "l", "ой, дитино, а на що ти житимеш?"],
-        [O(17.1), "l", "у тебе ж нормальна робота, стабільна зарплата"],
-        [O(19.9), "l", "ти подивись, який час навколо"],
-        [O(23.2), "l", "ай, роби як знаєш"],
-      ]}
-    />
-  )),
+  // THE CALL — phrases only (no chat UI)
+  T(5.0, 7.2, "«мам, я хочу|звільнитися»", 66),
+  T(7.2, 9.3, "«хочу змінити|кар'єру»", 66),
+  T(9.3, 12.1, "«стати|вчителькою»", 70),
   T(12.1, 14.5, "та сама пауза|~в слухавці", 64),
-  T(22.2, 25.9, "і наше улюблене", 64),
+  M(12.2, 14.5, "jim", 500, 300, { rot: -2 }),
+  T(14.5, 17.1, "«ой, дитино,|~а на що ти житимеш?»", 64),
+  T(17.1, 19.9, "«у тебе ж|~стабільна зарплата»", 64),
+  T(19.9, 22.2, "«ти подивись,|~який час навколо»", 64),
+  T(22.2, 23.4, "і наше улюблене:", 62),
+  T(23.4, 25.9, "«ай, роби|як знаєш»", 74),
+  M(23.5, 25.9, "pikachu", 380, 290, { y: 1480, rot: 2 }),
   // AFTER THE CALL
   T(25.9, 33.4, "нічого не зроблено|~а сил уже нема", 64),
   X(26.2, 33.4, (dur) => <Bars dur={dur} />),

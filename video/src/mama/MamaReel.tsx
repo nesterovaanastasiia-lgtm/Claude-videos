@@ -1,6 +1,6 @@
 import React from "react";
 import { loadFont } from "@remotion/fonts";
-import { AbsoluteFill, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
 
 /**
  * «Не кажіть мамі» — her own take (one slip cut at 42.58–44.16 s of the original).
@@ -199,6 +199,23 @@ const Planner: React.FC<{ dur: number; note?: string }> = ({ dur, note }) => {
   );
 };
 
+/** Screenshot of her Instagram highlight «PLAN'27» with a pulsing ring and a hand-written hint. */
+const Highlight: React.FC<{ dur: number }> = ({ dur }) => {
+  const { f, s, o } = usePop(dur);
+  const pulse = 1 + 0.06 * Math.sin(f / 4);
+  return (
+    <div style={{ position: "absolute", left: 420 - 160, top: 1250, width: 320, opacity: o, transform: `scale(${0.7 + 0.3 * s}) rotate(-2deg)` }}>
+      <div style={{ borderRadius: 30, overflow: "hidden", border: "6px solid #fff", boxShadow: CARD_SHADOW, background: "#121212" }}>
+        <Img src={staticFile("mama/highlight.jpg")} style={{ width: "100%", display: "block", transform: `scale(${pulse})` }} />
+      </div>
+      <div style={{ position: "absolute", left: 345, top: 90, whiteSpace: "nowrap", fontFamily: F_HAND, fontWeight: 700, fontSize: 72, color: "#fff", textShadow: SHADOW, transform: "rotate(-8deg)", lineHeight: 0.95, textAlign: "center" }}>
+        в актуальному
+        <div style={{ fontSize: 90 }}>←</div>
+      </div>
+    </div>
+  );
+};
+
 type Item = [number, number, React.ReactNode];
 /** all times below are ORIGINAL-take seconds; O() maps them to the edited cut */
 const T = (a: number, b: number, text: string, size?: number, y?: number): Item => [O(a), O(b), <Big text={text} dur={S(O(b) - O(a))} size={size} y={y} />];
@@ -221,7 +238,7 @@ const ITEMS: Item[] = [
   T(7.2, 9.3, "«хочу змінити|кар'єру»", 66),
   M(7.3, 9.3, "imagine", 460, 290, { y: 1460, rot: 2 }),
   T(9.3, 12.1, "«не хочу більше|бути вчителькою»", 64),
-  M(9.4, 12.1, "teacher", 480, 290, { y: 1460, rot: -2 }),
+  M(9.4, 12.1, "teacher", 580, 232, { y: 1420, rot: -2 }),
   T(12.1, 14.5, "та сама пауза|~в слухавці", 64),
   M(12.2, 14.5, "jim", 500, 300, { rot: 2 }),
   T(14.5, 17.1, "«ой, дитино,|~а на що ти житимеш?»", 64),
@@ -297,9 +314,10 @@ const ITEMS: Item[] = [
   X(129.9, 135.6, (dur, base) => <List base={base} dur={dur} mark="cross" items={[[O(130.2), "мамі"], [O(131.3), "чоловіку"], [O(135.0), "друзям"]]} />),
   // FINALE
   T(135.6, 140.4, "планер — в актуальному", 62),
-  X(136.0, 142.0, (dur) => <Planner dur={dur} note="в актуальному" />),
+  X(136.0, 138.6, (dur) => <Planner dur={dur} note="в актуальному" />),
+  X(138.6, 143.2, (dur) => <Highlight dur={dur} />),
   T(140.4, 146.1 + 1.58, "і нікому|~ні слова", 72),
-  M(142.0, 146.1 + 1.58, "shh", 520, 360, { pos: "50% 20%", rot: -2 }),
+  M(143.2, 146.1 + 1.58, "shh", 520, 360, { pos: "50% 20%", rot: -2 }),
 ];
 
 /** Punch-in zooms on the base video: toggles between 1.0 and 1.12 at every new caption, 4-frame ease, anchored on the face. */

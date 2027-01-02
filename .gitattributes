@@ -4,3 +4,4 @@ deliverables/rils-*.mp4 filter=lfs diff=lfs merge=lfs -text
 deliverables/reel_chotyry_arhetypy_memy_4k.mp4 filter=lfs diff=lfs merge=lfs -text
 deliverables/reel_20_pobachen_4k.mp4 filter=lfs diff=lfs merge=lfs -text
 deliverables/reel_petsi_ramzi_4k.mp4 filter=lfs diff=lfs merge=lfs -text
+deliverables/reel_ne_kazhy_mami_4k.mp4 filter=lfs diff=lfs merge=lfs -text

@@ -212,79 +212,120 @@ const X = (a: number, b: number, node: (dur: number, base: number) => React.Reac
 const ITEMS: Item[] = [
   // HOOK
   T(0.0, 2.6, "хочеш, щоб задумка|~100% не відбулася?", 70),
+  M(0.3, 2.6, "kermit2", 460, 300, { rot: 2 }),
   T(2.6, 5.0, "достатньо|розповісти мамі", 72),
   M(2.7, 5.0, "monkey", 300, 330, { y: 1450, rot: -2 }),
-  // THE CALL — phrases only (no chat UI)
+  // THE CALL — phrases only
   T(5.0, 7.2, "«мам, я хочу|звільнитися»", 66),
+  M(5.1, 7.2, "bye", 480, 280, { y: 1460, rot: -2 }),
   T(7.2, 9.3, "«хочу змінити|кар'єру»", 66),
-  T(9.3, 12.1, "«стати|вчителькою»", 70),
+  M(7.3, 9.3, "imagine", 460, 290, { y: 1460, rot: 2 }),
+  T(9.3, 12.1, "«не хочу більше|бути вчителькою»", 64),
+  M(9.4, 12.1, "teacher", 480, 290, { y: 1460, rot: -2 }),
   T(12.1, 14.5, "та сама пауза|~в слухавці", 64),
-  M(12.2, 14.5, "jim", 500, 300, { rot: -2 }),
+  M(12.2, 14.5, "jim", 500, 300, { rot: 2 }),
   T(14.5, 17.1, "«ой, дитино,|~а на що ти житимеш?»", 64),
+  M(14.6, 17.1, "chipmunk", 440, 300, { rot: -2 }),
   T(17.1, 19.9, "«у тебе ж|~стабільна зарплата»", 64),
+  M(17.2, 19.9, "harold", 360, 320, { rot: 2, pos: "50% 30%" }),
   T(19.9, 22.2, "«ти подивись,|~який час навколо»", 64),
+  M(20.0, 22.2, "fine", 480, 300, { rot: -2 }),
   T(22.2, 23.4, "і наше улюблене:", 62),
+  M(22.3, 23.4, "travolta", 440, 300, { rot: 2 }),
   T(23.4, 25.9, "«ай, роби|як знаєш»", 74),
-  M(23.5, 25.9, "pikachu", 380, 290, { y: 1480, rot: 2 }),
+  M(23.5, 25.9, "pikachu", 380, 290, { y: 1480, rot: -2 }),
   // AFTER THE CALL
   T(25.9, 33.4, "нічого не зроблено|~а сил уже нема", 64),
-  X(26.2, 33.4, (dur) => <Bars dur={dur} />),
-  M(27.4, 33.4, "sponge", 330, 250, { x: 770, y: 1420, rot: 3 }),
+  X(26.0, 29.6, (dur) => <Bars dur={dur} />),
+  M(29.6, 33.4, "sponge", 440, 320, { rot: 3 }),
   T(33.4, 36.6, "і ще почуття провини", 60),
-  M(33.5, 36.6, "pablo", 560, 340, { rot: -2 }),
+  M(33.5, 36.6, "pablo", 540, 330, { rot: -2 }),
   // STUDY
   T(36.6, 44.7, "шведи провели|~дослідження", 66),
-  X(37.0, 44.7, (dur) => (
+  X(36.8, 40.2, (dur) => (
     <Card dur={dur} y={1260} w={520} rot={-2}>
       <div style={{ fontFamily: F_BOLD, fontWeight: 600, fontSize: 22, color: "#999", letterSpacing: "0.08em" }}>ДОСЛІДЖЕННЯ · ШВЕЦІЯ</div>
       <div style={{ fontFamily: F_BOLD, fontWeight: 800, fontSize: 64, color: "#111", marginTop: 6, lineHeight: 1 }}>500+ людей</div>
       <div style={{ fontFamily: F_HAND, fontWeight: 700, fontSize: 52, color: PINK, marginTop: 8 }}>мета на рік</div>
     </Card>
   )),
+  M(40.2, 44.7, "nerd", 480, 300, { rot: 2 }),
   T(44.7, 49.9, "4 групи —|~4 різні поради", 64),
   X(44.8, 49.9, (dur, base) => <Quiz base={base} dur={dur} showAt={O(999)} worstAt={O(999)} ctrlAt={O(999)} />),
-  X(53.5, 63.4, (dur, base) => <Quiz base={base} dur={dur} showAt={O(54.6)} worstAt={O(55.6)} ctrlAt={O(58.2)} />),
   T(49.9, 53.5, "вгадаєш, у кого|~найгірший результат?", 62),
-  M(50.0, 53.5, "mathlady", 520, 350, { rot: -2 }),
+  M(50.0, 53.5, "mathlady", 500, 330, { rot: -2 }),
   T(53.5, 58.0, "у тих, кому порадили|~людину для підтримки", 58),
+  X(53.5, 56.0, (dur, base) => <Quiz base={base} dur={dur} showAt={O(53.9)} worstAt={O(54.8)} ctrlAt={O(999)} />),
+  M(56.0, 58.0, "kid", 330, 340, { rot: 2 }),
   T(58.0, 63.4, "навіть «нічого не робити»|~дало кращий результат", 54),
+  X(58.0, 60.6, (dur, base) => <Quiz base={base} dur={dur} showAt={O(57.0)} worstAt={O(57.0)} ctrlAt={O(58.5)} />),
+  M(60.6, 63.4, "sloth", 380, 330, { rot: -2 }),
   // MUM IS NOT THE ENEMY
   T(63.4, 66.9, "мама —|не ворог", 76),
   T(66.9, 69.4, "їй просто страшно", 66),
-  M(67.0, 69.4, "sweat", 480, 340, { rot: -2 }),
+  M(67.0, 69.4, "sweat", 460, 320, { rot: 2 }),
   T(69.4, 77.8, "вона пережила:", 66),
   X(69.6, 77.8, (dur, base) => <List base={base} dur={dur} mark="tick" items={[[O(70.5), "90-ті"], [O(71.6), "2000-ні"], [O(72.6), "ковід"], [O(75.0), "повномасштабку"]]} />),
   T(78.6, 84.6, "стабільна робота —|~її острівець під ногами", 62),
-  M(78.8, 84.6, "cat", 330, 360, { pos: "50% 100%", rot: 2 }),
+  M(78.8, 81.8, "cat", 330, 360, { pos: "50% 100%", rot: 2 }),
+  M(81.8, 84.6, "agent", 480, 300, { rot: -2 }),
   T(84.6, 88.4, "рятує від провалу", 64),
+  M(84.7, 88.4, "dealwith", 480, 300, { rot: 2 }),
   T(88.4, 92.6, "на досвіді|~своїх важких часів", 64),
+  M(88.5, 92.6, "flashback", 320, 360, { rot: -2, pos: "50% 30%" }),
   T(92.6, 95.0, "але своя голова|~на плечах є", 64),
-  M(92.7, 95.0, "rollsafe", 460, 320, { rot: -2 }),
+  M(92.7, 95.0, "rollsafe", 460, 320, { rot: 2 }),
   T(95.0, 98.7, "кожна така розмова", 62),
   X(95.2, 98.7, (dur, base) => <Resolve base={base} dur={dur} hits={[O(96.0), O(96.7), O(97.4), O(98.0)]} />),
   // EXPERT
   T(98.7, 101.0, "я кар'єрна порадниця", 62),
   T(101.0, 109.5, "перші місяці —|~нікому ні слова", 66),
-  M(103.5, 109.5, "zip", 480, 300, { rot: 2 }),
+  M(101.1, 103.5, "agent", 480, 300, { rot: 2 }),
+  M(103.5, 106.5, "zip", 480, 300, { rot: -2 }),
+  M(106.5, 109.5, "nope", 480, 300, { rot: 2 }),
   T(109.5, 114.4, "поки це лише намір", 62),
-  X(110.6, 114.4, (dur, base) => <List base={base} dur={dur} mark="empty" items={[[O(111.4), "план"], [O(112.3), "аргументи"], [O(113.0), "контраргументи"]]} />),
+  X(110.4, 114.4, (dur, base) => <List base={base} dur={dur} mark="empty" items={[[O(111.4), "план"], [O(112.3), "аргументи"], [O(113.0), "контраргументи"]]} />),
   T(114.4, 118.2, "зруйнувати можна|~однією колкою фразою", 60),
-  M(115.5, 118.2, "kermit", 440, 320, { rot: -2 }),
+  M(114.5, 116.3, "kermit", 440, 320, { rot: -2 }),
+  M(116.3, 118.2, "glass", 480, 300, { rot: 2 }),
   // HER PLANNER
   T(118.2, 126.2, "мій планер на рік", 64),
-  X(119.2, 126.2, (dur) => <Planner dur={dur} />),
+  X(118.4, 122.4, (dur) => <Planner dur={dur} />),
+  M(122.4, 126.2, "notes", 380, 340, { rot: -2 }),
   T(126.2, 135.6, "і я про них|~не скажу нікому", 62),
+  M(126.3, 129.9, "nope", 480, 300, { rot: -2 }),
   X(129.9, 135.6, (dur, base) => <List base={base} dur={dur} mark="cross" items={[[O(130.2), "мамі"], [O(131.3), "чоловіку"], [O(135.0), "друзям"]]} />),
   // FINALE
   T(135.6, 140.4, "планер — в актуальному", 62),
-  X(136.9, 142.0, (dur) => <Planner dur={dur} note="в актуальному" />),
+  X(136.0, 142.0, (dur) => <Planner dur={dur} note="в актуальному" />),
   T(140.4, 146.1 + 1.58, "і нікому|~ні слова", 72),
   M(142.0, 146.1 + 1.58, "shh", 520, 360, { pos: "50% 20%", rot: -2 }),
 ];
 
+/** Punch-in zooms on the base video: toggles between 1.0 and 1.12 at every new caption, 4-frame ease, anchored on the face. */
+const ZOOM_TIMES = ITEMS.filter((it) => (it[2] as React.ReactElement).type === Big).map((it) => it[0]).sort((x, y) => x - y);
+const useZoom = () => {
+  const f = useCurrentFrame();
+  let idx = -1;
+  for (let i = 0; i < ZOOM_TIMES.length; i++) if (S(ZOOM_TIMES[i]) <= f) idx = i;
+  if (idx < 0) return 1;
+  const cur = idx % 2 === 0 ? 1.12 : 1.0;
+  const prev = idx % 2 === 0 ? 1.0 : 1.12;
+  const p = interpolate(f - S(ZOOM_TIMES[idx]), [0, 4], [0, 1], clamp);
+  return prev + (cur - prev) * (1 - Math.pow(1 - p, 3));
+};
+const BaseVideo: React.FC = () => {
+  const z = useZoom();
+  return (
+    <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: "50% 28%" }}>
+      <OffthreadVideo src={staticFile("mama-src.mov")} style={{ width: "100%", height: "100%" }} />
+    </AbsoluteFill>
+  );
+};
+
 export const MamaReel: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#000" }}>
-    <OffthreadVideo src={staticFile("mama-src.mov")} style={{ width: "100%", height: "100%" }} />
+    <BaseVideo />
     {ITEMS.map(([a, b, node], k) => (
       <Sequence key={k} from={S(a)} durationInFrames={Math.max(1, S(b) - S(a))}>
         {node}
